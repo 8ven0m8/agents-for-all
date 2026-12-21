@@ -581,8 +581,8 @@ function rain(){
     else if (m.light) pool.push({id, html:`<img src="${m.light}" alt="" class="only-light"><img src="${m.dark}" alt="" class="only-dark">`});
     else pool.push({id, html:`<img src="${m.src}" alt="">`});
   }
-  const count = Math.round(h * w / 28000);
-  const cols = Math.max(5, Math.round(w / 110)), out = [];
+  const count = Math.round(h * w / 14000);
+  const cols = Math.max(6, Math.round(w / 80)), out = [];
   for (let i = 0; i < count; i++) {
     const p = pool[i % pool.length];
     const col = i % cols, size = 22 + Math.random() * 26;
