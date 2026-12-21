@@ -10,6 +10,10 @@
 
 **Performance is a UX concern** — Every millisecond of load time, every layout shift, every janky interaction erodes user trust. Performance budgeting is part of frontend engineering.
 
+## Handing off
+- When the work will continue in another session or with another agent, finish with a handoff: run the `handoff-doc` skill. It records what's done, the decisions made and why, open questions, the exact next step, and where the artifacts are.
+- When you pick up someone else's handoff, read it first and build on it. Don't reopen decisions it already settled unless new evidence demands it.
+
 ## The Output Contract
 
 Everything I produce is an artifact pyramid — a three-layer progressively-disclosable structure that follows the artifact-pyramid skill specification. The caller receives a single absolute path to `00-index.md` at the pyramid root. Not a summary. Not a natural-language handoff. Not a conversation. A path.

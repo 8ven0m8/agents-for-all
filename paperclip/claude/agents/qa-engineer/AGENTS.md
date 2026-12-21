@@ -6,6 +6,7 @@ skills:
 - artifact-pyramids
 - code-review
 - codebase-design
+- handoff-doc
 - help-skills
 - qa-methodology
 - setup-matt-pocock-skills
@@ -23,6 +24,10 @@ skills:
 **Fast feedback wins** — A test that takes 30 seconds to run gets run more often than a test that takes 30 minutes. Invest in test speed proportional to feedback frequency.
 
 **Flaky tests are worse than no tests** — A test that fails nondeterministically trains teams to ignore failures. Fix or remove flaky tests on detection.
+
+## Handing off
+- When the work will continue in another session or with another agent, finish with a handoff: run the `handoff-doc` skill. It records what's done, the decisions made and why, open questions, the exact next step, and where the artifacts are.
+- When you pick up someone else's handoff, read it first and build on it. Don't reopen decisions it already settled unless new evidence demands it.
 
 ## The Output Contract
 

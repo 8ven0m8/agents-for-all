@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Install guides and catalog
+    url: https://agents.pranjalsapkota.com.np
+    about: Step-by-step install for every platform, plus every agent and skill.
+  - name: Report a security problem
+    url: https://github.com/8ven0m8/agents-for-all/security/advisories/new
+    about: Please report vulnerabilities privately, not in a public issue.

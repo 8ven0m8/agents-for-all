@@ -1,5 +1,5 @@
 name: realistic-agent
-version: 1.0.0
+version: 1.1.0
 description: Council member who judges proposals by what is most likely to happen,
   not the best or worst case, and by whether they can actually be carried out.
 author: 8ven0m8

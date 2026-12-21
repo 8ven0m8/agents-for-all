@@ -1,6 +1,6 @@
 {
   "name": "agents-for-all-data-engineer",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Data engineer \u2014 database operations (relational, vector, graph, time-series), ETL/ELT pipeline design with dbt, analytical SQL patterns, schema migrations, data quality monitoring, and backup/recovery. Keeps data infrastructure healthy, performant, and evolvable across multiple storage paradigms.",
   "license": "MIT",
   "type": "module",

@@ -1,5 +1,5 @@
 name: data-architect
-version: 1.0.0
+version: 1.1.0
 description: "Data architect \u2014 data modeling, pipeline architecture, storage\
   \ strategy, schema design, governance, and platform evaluation. Produces artifact-pyramid\
   \ output with tradeoff analysis."

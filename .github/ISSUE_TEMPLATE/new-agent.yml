@@ -1,0 +1,45 @@
+name: New agent
+description: Propose a new agent for one of the teams.
+labels: [new agent]
+body:
+  - type: markdown
+    attributes:
+      value: Check the [agent catalog](https://agents.pranjalsapkota.com.np/#agents) first, to make sure the role isn't already covered.
+  - type: input
+    id: role
+    attributes:
+      label: Role
+      placeholder: Developer advocate
+    validations:
+      required: true
+  - type: dropdown
+    id: team
+    attributes:
+      label: Team
+      options:
+        - Executives
+        - Engineering
+        - Planning
+        - Research and writing
+        - Design
+        - Council
+        - A new team (explain below)
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What would you ask this agent to do?
+      description: Two or three real tasks. Explain why the existing agents handle them badly.
+    validations:
+      required: true
+  - type: textarea
+    id: principles
+    attributes:
+      label: How should it think?
+      description: The principles and decision rules that would make it good at the job, and what it should refuse to do.
+  - type: textarea
+    id: skills
+    attributes:
+      label: Skills it needs
+      description: Existing skills from the catalog, or new ones (and where they come from, with their license).

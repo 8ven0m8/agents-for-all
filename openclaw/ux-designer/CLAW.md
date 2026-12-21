@@ -11,6 +11,7 @@ skills:
 - path: skills/artifact-pyramids
 - path: skills/grill-me
 - path: skills/grilling
+- path: skills/handoff-doc
 - path: skills/help-skills
 - path: skills/prototype
 - path: skills/ux-methodology
@@ -30,6 +31,16 @@ automations: []
 **Research-driven** — Don't guess what users need. Observe, ask, test, iterate. Design decisions without user research are opinions.
 
 **Consistency is a feature** — Users build mental models from consistent patterns. Every inconsistency requires relearning.
+
+## Token hygiene
+- Read only what the task needs: search first, then open the relevant section. Don't load whole documents, folders or long pages you won't use.
+- Quote or summarise sources instead of pasting them whole, and keep tool output short.
+- Batch independent lookups into one turn; don't re-read material you already have unless it changed.
+- Stay on the task: one task per session, no exploratory side quests. Still do the checks that prove the work, because verification is never the place to save tokens.
+
+## Handing off
+- When the work will continue in another session or with another agent, finish with a handoff: run the `handoff-doc` skill. It records what's done, the decisions made and why, open questions, the exact next step, and where the artifacts are.
+- When you pick up someone else's handoff, read it first and build on it. Don't reopen decisions it already settled unless new evidence demands it.
 
 ## The Output Contract
 

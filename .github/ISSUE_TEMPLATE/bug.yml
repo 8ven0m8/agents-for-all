@@ -1,0 +1,45 @@
+name: Bug report
+description: An install step fails, an agent misbehaves, or something in the docs is wrong.
+labels: [bug]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Hermes
+        - Claude Code
+        - Claude Cowork
+        - Codex
+        - OpenClaw
+        - Paperclip
+        - ElizaOS
+        - Grok Bot
+        - Docs site
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent or skill
+      description: Which agent or skill is involved, if any.
+      placeholder: backend-engineer, help-skills, ...
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: From VERSION in the repo, or the plugin/package version your platform shows.
+      placeholder: "1.1.0"
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: The command you ran or what you asked the agent, and what you got. Paste error output as text.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true

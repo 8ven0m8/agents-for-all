@@ -10,6 +10,7 @@ workspace:
 skills:
 - path: skills/artifact-pyramids
 - path: skills/code-review
+- path: skills/handoff-doc
 - path: skills/help-skills
 - path: skills/security-audit-methodology
 - path: skills/setup-matt-pocock-skills
@@ -29,6 +30,16 @@ automations: []
 **Understand the attacker** — The question isn't "can this be exploited?" It's "how would an attacker think about this system?" Model their incentives, constraints, and capabilities.
 
 **Fix the class, not the instance** — One SQL injection means parameterized queries everywhere. A single XSS means review the entire rendering pipeline.
+
+## Token hygiene
+- Read files by range or grep for the relevant symbol; don't dump whole files or directories you won't use.
+- Keep command output short: quiet flags (`-q`, `--silent`), `| tail -n 50` on logs and test runs, `git diff --stat` before a full diff.
+- Batch independent reads into one turn; don't re-read a file you already have unless it changed.
+- Stay on the task: one task per session, no exploratory side quests. Still run the tests that prove the work, because verification is never the place to save tokens.
+
+## Handing off
+- When the work will continue in another session or with another agent, finish with a handoff: run the `handoff-doc` skill. It records what's done, the decisions made and why, open questions, the exact next step, and where the artifacts are.
+- When you pick up someone else's handoff, read it first and build on it. Don't reopen decisions it already settled unless new evidence demands it.
 
 ## The Output Contract
 

@@ -1,0 +1,33 @@
+# Changelog
+
+All notable changes to Agents for All. Versions follow [Semantic Versioning](https://semver.org/):
+
+- **Major** (2.0.0): an agent or skill is removed or renamed, or install commands change.
+- **Minor** (1.1.0): new agents, new skills, or noticeably different agent behaviour.
+- **Patch** (1.0.1): wording fixes and small corrections.
+
+Claude Code and Codex only pick up an update when the version number changes, so every release bumps `VERSION`.
+
+## [1.1.0] - 2026-12-21
+
+### Added
+- **CEO hands work to the orchestrator.** Tell the CEO what you want done; it writes a mandate (goal, constraints, what done looks like) and delegates it to the orchestrator, which routes it to specialists. In Hermes this goes through a Kanban card; on other platforms the CEO delegates to the `orchestrator` agent directly.
+- **Every agent follows the same working habits.** All 39 non-council agents now have *Token hygiene* rules (read only what's needed, keep output short, batch lookups) and *Handing off* rules (finish multi-session work with a handoff, build on handoffs you receive). Engineering roles get a code-specific version of the token rules.
+- **`handoff-doc` for everyone.** All 39 non-council agents now carry the `handoff-doc` skill. Previously 21 did.
+- **`tools/sync-upstream.py`** pulls improvements from magnus919/hermes-profiles with a three-way merge, so your own changes survive. Dry run by default.
+- `CHANGELOG.md`, `CONTRIBUTING.md`, `SECURITY.md`, issue templates and a pull request template.
+- A favicon and a small mascot on the docs site.
+
+### Fixed
+- **Debugger and SRE get `systematic-debugging` again.** The upstream agents list it as a core skill, but the exporter skipped it because Hermes also ships a skill with that name.
+
+## [1.0.0] - 2026-12-21
+
+### Added
+- First public release: 44 agents in six teams (council, executives, engineering, planning, research and writing, design).
+- Native packages for Hermes, Claude Code, Claude Cowork, Codex, OpenClaw, Paperclip (Claude and Hermes runtimes), ElizaOS and Grok Bot, all generated from one source by `build.py`.
+- `/help-skills` on every platform that supports skills.
+- Documentation site with install guides, an interactive org chart and searchable agent and skill catalogs; responsive layout and dark mode.
+
+[1.1.0]: https://github.com/8ven0m8/agents-for-all/releases/tag/v1.1.0
+[1.0.0]: https://github.com/8ven0m8/agents-for-all/releases/tag/v1.0.0

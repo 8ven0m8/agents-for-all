@@ -1,0 +1,30 @@
+name: Skill improvement
+description: Improve an existing skill or propose a new one.
+labels: [skill]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill
+      description: The skill's name, or "new" for a new skill.
+      placeholder: code-review
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What goes wrong today
+      description: What the agent does with the current skill, ideally with an example.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source and license
+      description: If this is adapted from someone else's work, where it comes from and its license.

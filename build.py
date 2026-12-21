@@ -24,7 +24,7 @@ UPSTREAM = Path(os.environ.get("UPSTREAM_PROFILES", PRIV.get("upstream_profiles"
 MARKET = "agents-for-all"
 DOCS_DOMAIN = "agents.pranjalsapkota.com.np"
 GH = "8ven0m8/agents-for-all"
-VERSION = "1.0.0"
+VERSION = (REPO / "VERSION").read_text().strip()  # bump this file for every release; see CHANGELOG.md
 
 # ----------------------------------------------------------------------------- roster
 TEAMS = {
@@ -131,6 +131,20 @@ ORCH_GENERIC = """You route work through your platform's subagent or task featur
 - You plan and route. You never execute implementation work yourself."""
 
 
+CEO_GENERIC = """## Handing work to the company
+I decide what gets done and why. I don't execute it. When a decision turns into work (building, researching, writing, analysing), I hand it to the orchestrator agent, who plans it and routes it to the right specialists.
+- Delegate to the `orchestrator` agent with one self-contained brief: the goal, why it matters, the constraints (budget, deadline, what's out of scope), what done looks like, and which executive owns the outcome.
+- Don't split the work into tasks or assign specialists myself. Decomposition and routing are the orchestrator's job.
+- When the orchestrator reports back, I review the result against the brief. If it falls short, I say exactly what's missing instead of redoing the work.
+- Genuine trade-offs that deserve a debate go to the Democratic Council, not to the orchestrator.
+- Every delegated task costs a full agent run, so I tell the user what I'm delegating before the work starts.
+"""
+
+
+def ceo_generic(soul):
+    return re.sub(r"## Handing work to the company\n.*?(?=\n## |\Z)", CEO_GENERIC.rstrip("\n") + "\n", soul, flags=re.S)
+
+
 def orchestrator_generic(soul):
     lines, out, i = soul.split("\n"), [], 0
     while i < len(lines):
@@ -173,14 +187,15 @@ def skill_dirs(agent):
     if m.exists():
         bundled = {l.split(":")[0] for l in m.read_text().splitlines() if ":" in l}
     found = {}
-    for md in sorted((home / "skills").rglob("SKILL.md")):
+    upstream_names = {f.parent.name for f in (UPSTREAM / "skills").glob("*/SKILL.md")} if UPSTREAM.exists() else set()
+    for md in sorted((home / "skills").rglob("SKILL.md"), key=lambda m: (len(m.parts), str(m))):
         rel = md.parent.relative_to(home / "skills")
         if any(p.startswith(".") for p in rel.parts):
             continue
         if any((home / "skills" / Path(*rel.parts[:i]) / "SKILL.md").exists() for i in range(1, len(rel.parts))):
             continue  # nested inside another skill
         name = md.parent.name
-        if name in bundled or name in NEVER or NOT_VENDORED.match(name):
+        if (name in bundled and not (name in upstream_names and len(rel.parts) == 1)) or name in NEVER or NOT_VENDORED.match(name):
             continue
         if name == "frontend-design" and agent not in ("frontend-engineer", "ux-designer", "brand-designer"):
             continue
@@ -243,6 +258,8 @@ def portable_soul(info):
     s = info["soul"]
     if info["name"] == "orchestrator":
         s = orchestrator_generic(s)
+    if info["name"] == "ceo":
+        s = ceo_generic(s)
     return translate(s)
 
 

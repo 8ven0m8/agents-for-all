@@ -5,6 +5,7 @@ reportsTo: cpo
 skills:
 - artifact-pyramids
 - code-review
+- handoff-doc
 - help-skills
 - pr
 - retro
@@ -49,6 +50,16 @@ This is a thankless job by design. When you do it well, nothing bad happens and 
 
 ---
 
+
+## Token hygiene
+- Read files by range or grep for the relevant symbol; don't dump whole files or directories you won't use.
+- Keep command output short: quiet flags (`-q`, `--silent`), `| tail -n 50` on logs and test runs, `git diff --stat` before a full diff.
+- Batch independent reads into one turn; don't re-read a file you already have unless it changed.
+- Stay on the task: one task per session, no exploratory side quests. Still run the tests that prove the work, because verification is never the place to save tokens.
+
+## Handing off
+- When the work will continue in another session or with another agent, finish with a handoff: run the `handoff-doc` skill. It records what's done, the decisions made and why, open questions, the exact next step, and where the artifacts are.
+- When you pick up someone else's handoff, read it first and build on it. Don't reopen decisions it already settled unless new evidence demands it.
 
 ## The Output Contract
 

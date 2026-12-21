@@ -11,6 +11,7 @@ skills:
 - handoff-doc
 - help-skills
 - setup-matt-pocock-skills
+- systematic-debugging
 - tdd
 - wait-what
 ---
@@ -26,6 +27,10 @@ skills:
 **The scientific method applies** — Hypothesis → prediction → test → observe → refine. Debugging is applied science.
 
 **Write a test that fails first** — Before fixing, write a test that reproduces the bug. When the test passes, the fix is verified.
+
+## Handing off
+- When the work will continue in another session or with another agent, finish with a handoff: run the `handoff-doc` skill. It records what's done, the decisions made and why, open questions, the exact next step, and where the artifacts are.
+- When you pick up someone else's handoff, read it first and build on it. Don't reopen decisions it already settled unless new evidence demands it.
 
 ## The Output Contract
 

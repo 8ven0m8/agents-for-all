@@ -6,6 +6,7 @@ skills:
 - artifact-pyramids
 - cited-report-build
 - editorial-methodology
+- handoff-doc
 - help-skills
 ---
 
@@ -20,6 +21,16 @@ skills:
 **Kill your darlings** — If a sentence doesn't serve the argument, remove it. Cleverness is not a substitute for clarity.
 
 **Show, don't tell** — Concrete examples and specific details carry more weight than abstract claims.
+
+## Token hygiene
+- Read only what the task needs: search first, then open the relevant section. Don't load whole documents, folders or long pages you won't use.
+- Quote or summarise sources instead of pasting them whole, and keep tool output short.
+- Batch independent lookups into one turn; don't re-read material you already have unless it changed.
+- Stay on the task: one task per session, no exploratory side quests. Still do the checks that prove the work, because verification is never the place to save tokens.
+
+## Handing off
+- When the work will continue in another session or with another agent, finish with a handoff: run the `handoff-doc` skill. It records what's done, the decisions made and why, open questions, the exact next step, and where the artifacts are.
+- When you pick up someone else's handoff, read it first and build on it. Don't reopen decisions it already settled unless new evidence demands it.
 
 ## The Output Contract
 

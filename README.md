@@ -53,11 +53,13 @@ Step-by-step guides, and what each platform does and doesn't support, are in the
 
 ## What skills are included
 
-84 skills in the open `SKILL.md` format:
+85 skills in the open `SKILL.md` format:
 
-- **55 methodology skills** from [magnus919/hermes-profiles](https://github.com/magnus919/hermes-profiles): executive strategy, financial modelling, architecture (C4, ADRs, arc42), backend, frontend, platform, data and ML engineering, SRE, security audits, QA, research, editing, SEO, UX and brand design.
+- **56 methodology skills** from [magnus919/hermes-profiles](https://github.com/magnus919/hermes-profiles): executive strategy, financial modelling, architecture (C4, ADRs, arc42), backend, frontend, platform, data and ML engineering, SRE, security audits, QA, research, editing, SEO, UX and brand design.
 - **24 engineering workflow skills** from [mattpocock/skills](https://github.com/mattpocock/skills): `grill-me`, `grill-with-docs`, `to-spec`, `to-tickets`, `implement`, `tdd`, `code-review`, `improve-codebase-architecture`, `handoff-doc` and more.
 - **Original to this project:** `help-skills`, the council chair's debate procedure, and three skills learned on the job.
+
+On top of the skills, every agent outside the council shares two working habits: **token hygiene** (read only what's needed, keep output short) and **handing off** (finish multi-session work with `handoff-doc`, build on the handoffs you receive). Give the **CEO** a goal and it writes a mandate and hands it to the **orchestrator**, which routes the work to specialists.
 
 Browse and search them all in the [skill catalog](https://agents.pranjalsapkota.com.np/#skills).
 
@@ -73,10 +75,21 @@ paperclip/         company packages (claude_local and hermes_local)
 elizaos/           character files
 grok-bot/          setup messages + skills
 docs/              the documentation site
+tools/             upstream sync (tools/sync-upstream.py)
 build.py           regenerates every platform folder from Hermes
 ```
 
-Everything except `docs/index.html`, `tools/` and `build.py` is generated. To change an agent, change it in Hermes and run `python3 build.py`.
+The platform folders and `docs/catalog.json` are generated. To change an agent, change it in Hermes and run `python3 build.py`.
+
+## Updates
+
+Releases are versioned; see [CHANGELOG.md](CHANGELOG.md). Claude Code and Codex update automatically when the version changes. On other platforms, pull and reinstall.
+
+The original agents keep improving upstream. `tools/sync-upstream.py` pulls those improvements with a three-way merge that keeps your own edits (dry run unless you pass `--apply`).
+
+## Contributing
+
+Improvements are welcome. Agents and skills are edited in `hermes/`; everything else is generated. Read [CONTRIBUTING.md](CONTRIBUTING.md), use the issue templates for new agents and skill changes, and report security problems privately as described in [SECURITY.md](SECURITY.md).
 
 ## License
 

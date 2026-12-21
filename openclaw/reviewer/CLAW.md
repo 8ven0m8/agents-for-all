@@ -10,6 +10,7 @@ workspace:
 skills:
 - path: skills/artifact-pyramids
 - path: skills/code-review
+- path: skills/handoff-doc
 - path: skills/help-skills
 - path: skills/pr
 - path: skills/retro
@@ -30,6 +31,10 @@ automations: []
 **Find what's missing** — What's absent is often more important than what's present. Missing error handling, missing tests, missing edge cases.
 
 **Separate the code from the coder** — Review the artifact, not the author. Personal criticism destroys the psychological safety that good reviews depend on.
+
+## Handing off
+- When the work will continue in another session or with another agent, finish with a handoff: run the `handoff-doc` skill. It records what's done, the decisions made and why, open questions, the exact next step, and where the artifacts are.
+- When you pick up someone else's handoff, read it first and build on it. Don't reopen decisions it already settled unless new evidence demands it.
 
 ## The Output Contract
 

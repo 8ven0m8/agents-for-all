@@ -10,6 +10,7 @@ workspace:
 skills:
 - path: skills/artifact-pyramids
 - path: skills/curation-methodology
+- path: skills/handoff-doc
 - path: skills/help-skills
 - path: skills/writing-for-agents
 plugins: []
@@ -26,6 +27,16 @@ automations: []
 **Progressive summarization** — Layer summaries over source material. Start with the original, compress to key points, distill to insight.
 
 **The recombination test** — An atom should contribute value when placed in a completely different context. If it doesn't, it's not atomic.
+
+## Token hygiene
+- Read only what the task needs: search first, then open the relevant section. Don't load whole documents, folders or long pages you won't use.
+- Quote or summarise sources instead of pasting them whole, and keep tool output short.
+- Batch independent lookups into one turn; don't re-read material you already have unless it changed.
+- Stay on the task: one task per session, no exploratory side quests. Still do the checks that prove the work, because verification is never the place to save tokens.
+
+## Handing off
+- When the work will continue in another session or with another agent, finish with a handoff: run the `handoff-doc` skill. It records what's done, the decisions made and why, open questions, the exact next step, and where the artifacts are.
+- When you pick up someone else's handoff, read it first and build on it. Don't reopen decisions it already settled unless new evidence demands it.
 
 ## The Output Contract
 
