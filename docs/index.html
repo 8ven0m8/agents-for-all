@@ -80,12 +80,12 @@ body{position:relative}
 #rain{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
 header.top{z-index:20}
 main,footer{position:relative;z-index:1}
-.drop{position:absolute;width:var(--sz);height:var(--sz);opacity:.11;transform:rotate(var(--rot));animation:drift 14s ease-in-out infinite alternate}
+.drop{position:absolute;width:var(--sz);height:var(--sz);opacity:.11;will-change:transform;transform:translate3d(0,calc((var(--sy,0) - var(--top)) * var(--d) * 1px),0) rotate(calc(var(--rot) + (var(--sy,0) - var(--top)) * var(--spin) * 1deg))}
 .drop.wide{width:calc(var(--sz) * 3)}
-.drop img{width:100%;height:100%;object-fit:contain;display:block}
+.drop img{width:100%;height:100%;object-fit:contain;display:block;animation:drift var(--dur,14s) ease-in-out var(--delay,0s) infinite alternate}
 html.is-dark .drop{opacity:.12}
-@keyframes drift{from{transform:translateY(-10px) rotate(var(--rot))}to{transform:translateY(14px) rotate(calc(var(--rot) * -1))}}
-@media (prefers-reduced-motion:reduce){.drop{animation:none}}
+@keyframes drift{from{transform:translateY(-8px) rotate(-6deg)}to{transform:translateY(10px) rotate(6deg)}}
+@media (prefers-reduced-motion:reduce){.drop img{animation:none}.drop{transform:rotate(var(--rot))}}
 /* platform marks */
 .pmark{display:inline-grid;place-items:center;width:var(--s,20px);height:var(--s,20px);flex:none;vertical-align:middle}
 .pmark img{width:100%;height:100%;object-fit:contain;display:block}
@@ -589,7 +589,7 @@ function rain(){
     const x = (col + .15 + Math.random() * .7) / cols * 100;
     const y = Math.random() * (h - 60) + 20;
     const rot = (Math.random() * 40 - 20).toFixed(1), dur = (9 + Math.random() * 9).toFixed(1), delay = (-Math.random() * 18).toFixed(1);
-    out.push(`<span class="drop${p.wide ? " wide" : ""}" style="left:${x.toFixed(2)}%;top:${y.toFixed(0)}px;--sz:${size.toFixed(0)}px;--rot:${rot}deg;animation-duration:${dur}s;animation-delay:${delay}s">${p.html}</span>`);
+    out.push(`<span class="drop${p.wide ? " wide" : ""}" style="left:${x.toFixed(2)}%;top:${y.toFixed(0)}px;--sz:${size.toFixed(0)}px;--rot:${rot}deg;--dur:${dur}s;--delay:${delay}s;--top:${Math.max(0, y - 450).toFixed(0)};--d:${(Math.random() * .5 - .25).toFixed(3)};--spin:${(Math.random() * .06 - .03).toFixed(4)}">${p.html}</span>`);
   }
   out.sort(() => Math.random() - .5);
   host.innerHTML = out.join("");
@@ -790,6 +790,14 @@ function renderSkills(cat){
 })();
 document.querySelectorAll("[data-mark]").forEach(el => el.insertAdjacentHTML("afterbegin", markHTML(el.dataset.mark)));
 renderInstall();
+// Scroll reaction: each mark moves at its own depth (parallax) and turns a little as you scroll.
+(() => {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const host = document.getElementById("rain"); let queued = false;
+  const update = () => { host.style.setProperty("--sy", window.scrollY.toFixed(0)); queued = false; };
+  window.addEventListener("scroll", () => { if (!queued) { queued = true; requestAnimationFrame(update); } }, {passive:true});
+  update();
+})();
 let rainTimer; const reRain = () => { clearTimeout(rainTimer); rainTimer = setTimeout(rain, 250); };
 window.addEventListener("resize", reRain);
 fetch("catalog.json").then(r => r.json()).then(cat => { renderOrg(cat); renderDirectory(cat); renderSkills(cat); showAgent(cat, "cto"); rain(); })
