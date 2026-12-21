@@ -75,6 +75,17 @@ header.top .wrap{display:flex;align-items:center;gap:28px;height:62px}
 .empty{display:flex;align-items:center;gap:14px;color:var(--ink-2);padding:18px 0}
 .empty img{width:56px;height:auto;flex:none}
 footer .logo{width:22px;height:24px;vertical-align:-6px;margin-right:8px}
+/* background rain */
+body{position:relative}
+#rain{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+header.top{z-index:20}
+main,footer{position:relative;z-index:1}
+.drop{position:absolute;width:var(--sz);height:var(--sz);opacity:.11;transform:rotate(var(--rot));animation:drift 14s ease-in-out infinite alternate}
+.drop.wide{width:calc(var(--sz) * 3)}
+.drop img{width:100%;height:100%;object-fit:contain;display:block}
+html.is-dark .drop{opacity:.12}
+@keyframes drift{from{transform:translateY(-10px) rotate(var(--rot))}to{transform:translateY(14px) rotate(calc(var(--rot) * -1))}}
+@media (prefers-reduced-motion:reduce){.drop{animation:none}}
 /* platform marks */
 .pmark{display:inline-grid;place-items:center;width:var(--s,20px);height:var(--s,20px);flex:none;vertical-align:middle}
 .pmark img{width:100%;height:100%;object-fit:contain;display:block}
@@ -317,6 +328,7 @@ ol.flow li + li::before{content:"";position:absolute;left:-12px;top:22px;width:1
   </div>
 </header>
 
+<div id="rain" aria-hidden="true"></div>
 <main id="top">
 <div class="wrap hero">
   <div class="hero-grid">
@@ -537,28 +549,51 @@ const REPO = "8ven0m8/agents-for-all";
 const RAW = "https://github.com/" + REPO + "/raw/main/";
 const TEAM_NAME = {council:"Council", executives:"Executives", engineering:"Engineering", planning:"Planning", "research-writing":"Research & writing", design:"Design"};
 const TIER = {opus:"Opus", sonnet:"Sonnet", haiku:"Haiku"};
-// Platform marks. Official artwork only where the project publishes it for reuse (see NOTICE.md);
-// the others get a neutral monogram badge, not their logo.
+// Platform marks: each platform's own mascot or logo (sources in NOTICE.md).
 const MARKS = {
   hermes:   {name:"Hermes", light:"platforms/hermes-light.svg", dark:"platforms/hermes-dark.svg"},
-  claude:   {name:"Claude Code", badge:"CC"},
-  cowork:   {name:"Claude Cowork", badge:"CW"},
-  codex:    {name:"Codex", badge:"CX"},
+  claude:   {name:"Claude Code", src:"platforms/claude-code.svg", pixel:true},
+  cowork:   {name:"Claude Cowork", src:"platforms/claude.svg"},
+  codex:    {name:"Codex", src:"platforms/codex-dots-felipe.webp", rain:["platforms/codex-dots-felipe.webp","platforms/codex-dots-todd.webp","platforms/codex-dots-alfred.webp","platforms/codex-dots-iggy.webp"]},
   pi:       {name:"Pi", src:"platforms/pi.svg"},
   openclaw: {name:"OpenClaw", src:"platforms/openclaw.svg"},
   paperclip:{name:"Paperclip", wide:true, light:"platforms/paperclip-black.svg", dark:"platforms/paperclip-white.svg", agent:"platforms/paperclip-agent.webp"},
   elizaos:  {name:"ElizaOS", src:"platforms/elizaos.svg"},
-  grok:     {name:"Grok Bot", badge:"GB"},
+  grok:     {name:"Grok Bot", src:"platforms/grok-bot.svg"},
 };
 function markHTML(id, size){
   const m = MARKS[id], st = size ? ` style="--s:${size}px"` : "";
   if (m.badge) return `<span class="pmark badge"${st} aria-hidden="true">${m.badge}</span>`;
-  const img = (src, cls) => `<img src="${src}" alt=""${cls ? ` class="${cls}"` : ""} loading="lazy">`;
+  const img = (src, cls) => `<img src="${src}" alt=""${cls ? ` class="${cls}"` : ""} loading="lazy"${m.pixel ? ' style="image-rendering:pixelated"' : ""}>`;
   const inner = m.src ? img(m.src) : img(m.light, "only-light") + img(m.dark, "only-dark");
   return `<span class="pmark${m.wide ? " wide" : ""}"${st} aria-hidden="true">${inner}</span>`;
 }
 // Paperclip's tab and headers show its official lockup, which already spells the name.
 const markAndName = (id, size) => MARKS[id].wide ? `${markHTML(id, size)}<span class="sr">${MARKS[id].name}</span>` : `${markHTML(id, size)}${MARKS[id].name}`;
+// Background: the nine platforms' marks scattered down the page, drifting gently.
+function rain(){
+  const host = document.getElementById("rain");
+  const h = document.documentElement.scrollHeight, w = document.documentElement.clientWidth;
+  const pool = [];
+  for (const [id, m] of Object.entries(MARKS)) {
+    if (m.rain) m.rain.forEach(src => pool.push({id, html:`<img src="${src}" alt="">`}));
+    else if (m.agent) pool.push({id, html:`<img src="${m.agent}" alt="">`});
+    else if (m.light) pool.push({id, html:`<img src="${m.light}" alt="" class="only-light"><img src="${m.dark}" alt="" class="only-dark">`});
+    else pool.push({id, html:`<img src="${m.src}" alt="">`});
+  }
+  const count = Math.round(h * w / 60000);
+  const cols = Math.max(4, Math.round(w / 150)), out = [];
+  for (let i = 0; i < count; i++) {
+    const p = pool[i % pool.length];
+    const col = i % cols, size = 22 + Math.random() * 26;
+    const x = (col + .15 + Math.random() * .7) / cols * 100;
+    const y = Math.random() * (h - 60) + 20;
+    const rot = (Math.random() * 40 - 20).toFixed(1), dur = (9 + Math.random() * 9).toFixed(1), delay = (-Math.random() * 18).toFixed(1);
+    out.push(`<span class="drop${p.wide ? " wide" : ""}" style="left:${x.toFixed(2)}%;top:${y.toFixed(0)}px;--sz:${size.toFixed(0)}px;--rot:${rot}deg;animation-duration:${dur}s;animation-delay:${delay}s">${p.html}</span>`);
+  }
+  out.sort(() => Math.random() - .5);
+  host.innerHTML = out.join("");
+}
 const emptyState = msg => `<div class="empty"><img src="mascot.svg" alt="" width="56" height="70"><p style="margin:0">${msg}</p></div>`;
 document.getElementById("platform-strip").insertAdjacentHTML("beforeend",
   Object.keys(MARKS).map(id => `<span class="chip-p">${markAndName(id, 20)}</span>`).join(""));
@@ -755,8 +790,10 @@ function renderSkills(cat){
 })();
 document.querySelectorAll("[data-mark]").forEach(el => el.insertAdjacentHTML("afterbegin", markHTML(el.dataset.mark)));
 renderInstall();
-fetch("catalog.json").then(r => r.json()).then(cat => { renderOrg(cat); renderDirectory(cat); renderSkills(cat); showAgent(cat, "cto"); })
-  .catch(() => { document.getElementById("org").innerHTML = "<p>The agent catalog didn't load. Open this page through a web server, or browse <a href='https://github.com/"+REPO+"'>the repository</a>.</p>"; });
+let rainTimer; const reRain = () => { clearTimeout(rainTimer); rainTimer = setTimeout(rain, 250); };
+window.addEventListener("resize", reRain);
+fetch("catalog.json").then(r => r.json()).then(cat => { renderOrg(cat); renderDirectory(cat); renderSkills(cat); showAgent(cat, "cto"); rain(); })
+  .catch(() => { rain(); document.getElementById("org").innerHTML = "<p>The agent catalog didn't load. Open this page through a web server, or browse <a href='https://github.com/"+REPO+"'>the repository</a>.</p>"; });
 </script>
 </body>
 </html>

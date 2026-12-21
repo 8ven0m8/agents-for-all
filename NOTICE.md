@@ -26,4 +26,9 @@ Platform artwork is used only to show which tools the agents work with. Each one
 | Paperclip lockup and agent character | `docs/platforms/paperclip-*` | [Paperclip creator kit](https://paperclip.ing/creators/kit/) | Used per the kit's rules: logo unmodified, character shown as an agent |
 | elizaOS logo | `docs/platforms/elizaos.svg` | [elizaOS/eliza](https://github.com/elizaOS/eliza) `packages/app/public/brand/logos/logo_blue_nobg.svg` | MIT, elizaOS |
 
-Claude Code, Claude Cowork, Codex and Grok Bot are shown with neutral text badges, not their logos or mascots, because those aren't published for third-party use.
+| Clawd (Claude Code) | `docs/platforms/claude-code.svg` | Pixel art shipped inside Claude Code | Anthropic. Not published for reuse; used without permission |
+| Claude logo (Cowork) | `docs/platforms/claude.svg` | claude.com | Anthropic. Not published for reuse; used without permission |
+| OpenAI dots characters (Codex) | `docs/platforms/codex-dots-*.webp` | openai.com/dots | OpenAI. Not published for reuse; used without permission |
+| Grok Bot face | `docs/platforms/grok-bot.svg` | grok.com | xAI. Not published for reuse; used without permission |
+
+The owners of the last four can ask for their artwork to be removed and it will be taken down promptly.
