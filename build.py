@@ -18,10 +18,10 @@ except ImportError:
 REPO = Path(__file__).resolve().parent
 HERMES = Path(os.environ.get("HERMES_ROOT", Path.home() / ".hermes"))
 PROFILES = HERMES / "profiles"
-PRIVATE = Path(os.environ.get("COMPANY_AGENTS_PRIVATE", Path.home() / ".config/company-agents/private.json"))
+PRIVATE = Path(os.environ.get("AGENTS_FOR_ALL_PRIVATE", Path.home() / ".config/agents-for-all/private.json"))
 PRIV = json.loads(PRIVATE.read_text()) if PRIVATE.exists() else {}
 UPSTREAM = Path(os.environ.get("UPSTREAM_PROFILES", PRIV.get("upstream_profiles", REPO.parent / "hermes-profiles")))
-MARKET = "company-agents"
+MARKET = "agents-for-all"
 DOCS_DOMAIN = "agents.pranjalsapkota.com.np"
 GH = "8ven0m8/agents-for-all"
 VERSION = "1.0.0"
@@ -441,7 +441,7 @@ def build_openclaw(infos):
               "skills": [{"path": f"skills/{n}"} for n in sorted(list(skills) + ["help-skills"])],
               "plugins": [], "mcpServers": {}, "automations": []}
         (d / "CLAW.md").write_text("---\n" + yaml.safe_dump(fm, sort_keys=False) + "---\n\n" + portable_soul(info))
-        pkg = {"name": f"company-agents-{info['name']}", "version": VERSION, "description": info["desc"],
+        pkg = {"name": f"agents-for-all-{info['name']}", "version": VERSION, "description": info["desc"],
                "license": "MIT", "type": "module", "openclaw": {"template": "CLAW.md"}}
         (d / "package.json").write_text(json.dumps(pkg, indent=2) + "\n")
     (root / "install-all.sh").write_text(OPENCLAW_INSTALL)
@@ -463,8 +463,8 @@ def build_paperclip(infos, infos_by):
     for runtime, adapter in (("hermes", "hermes_local"), ("claude", "claude_local")):
         root = REPO / "paperclip" / runtime
         reset(root)
-        company = {"name": "Company Agents", "description": "A ready-made AI company: executives, engineers, planners, researchers, writers and designers, plus an advisory council.",
-                   "slug": f"company-agents-{runtime}", "schema": "agentcompanies/v1", "version": VERSION, "license": "MIT",
+        company = {"name": "Agents for All", "description": "A ready-made AI company: executives, engineers, planners, researchers, writers and designers, plus an advisory council.",
+                   "slug": f"agents-for-all-{runtime}", "schema": "agentcompanies/v1", "version": VERSION, "license": "MIT",
                    "goals": ["Turn the owner's goals into shipped, verified work", "Keep strategy, engineering and product coherent"]}
         (root / "COMPANY.md").write_text("---\n" + yaml.safe_dump(company, sort_keys=False) + "---\n\n"
                                          + f"44 specialist agents organised as a company. Every agent runs on `{adapter}`.\n\n"
@@ -493,7 +493,7 @@ def build_paperclip(infos, infos_by):
             for md in f.parents[0].parent.rglob("*.md") if f.parent.name == "references" else f.parent.rglob("*.md"):
                 md.write_text(md.read_text().replace("AGENTS.md", "AGENTS-guide.md"))
         (root / ".paperclip.yaml").write_text(yaml.safe_dump(ycfg, sort_keys=False))
-        (root / "README.md").write_text(f"# Company Agents ({adapter})\n\nImport with `paperclipai company import {GH}/paperclip/{runtime}` "
+        (root / "README.md").write_text(f"# Agents for All ({adapter})\n\nImport with `paperclipai company import {GH}/paperclip/{runtime}` "
                                         "or from a local clone. Full guide: https://agents.pranjalsapkota.com.np/#paperclip\n")
 
 

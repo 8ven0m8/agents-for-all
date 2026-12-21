@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Company Agents: 44 specialist agents for Hermes, Claude Code, Codex, OpenClaw and more</title>
+<title>Agents for All: 44 specialist agents for Hermes, Claude Code, Codex, OpenClaw and more</title>
 <meta name="description" content="A ready-made company of 44 AI agents (executives, engineers, planners, researchers, writers, designers and an advisory council) that installs natively into Hermes, Claude Code, Claude Cowork, Codex, OpenClaw, Paperclip, ElizaOS and Grok Bot.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -267,9 +267,9 @@ nav.main{order:2}
 <body>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="Company Agents home">
+    <a class="brand" href="#top" aria-label="Agents for All home">
       <span class="mark" aria-hidden="true"><i style="background:var(--council)"></i><i style="background:var(--executives)"></i><i style="background:var(--engineering)"></i><i style="background:var(--planning)"></i><i style="background:var(--research-writing)"></i><i style="background:var(--design)"></i></span>
-      Company Agents
+      Agents for All
     </a>
     <button class="theme-btn" type="button" aria-label="Switch to dark mode" title="Toggle dark mode"><svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M21 14.5A8.5 8.5 0 0 1 9.5 3a8.5 8.5 0 1 0 11.5 11.5Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg></button>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
@@ -489,11 +489,11 @@ const PLATFORMS = [
  {id:"claude", name:"Claude Code", body:`
   <ol class="steps">
    <li><h4>Add the marketplace</h4>${codeBlock("claude plugin marketplace add "+REPO)}</li>
-   <li><h4>Install the teams you want</h4><p>Six team plugins, each with its agents as subagents plus their skills. Add <code>help-skills</code> for the /help-skills command.</p>${codeBlock("claude plugin install engineering@company-agents\nclaude plugin install planning@company-agents\nclaude plugin install help-skills@company-agents\n# also: council, executives, research-writing, design")}<p>You can also browse and install from inside a session with <code>/plugin</code>.</p></li>
+   <li><h4>Install the teams you want</h4><p>Six team plugins, each with its agents as subagents plus their skills. Add <code>help-skills</code> for the /help-skills command.</p>${codeBlock("claude plugin install engineering@agents-for-all\nclaude plugin install planning@agents-for-all\nclaude plugin install help-skills@agents-for-all\n# also: council, executives, research-writing, design")}<p>You can also browse and install from inside a session with <code>/plugin</code>.</p></li>
    <li><h4>Use an agent</h4><p>Ask Claude to delegate ("have the backend engineer review this migration"), or call one directly:</p>${codeBlock("@agent-engineering:backend-engineer review the auth middleware")}</li>
    <li><h4>List your skills</h4>${codeBlock("/help-skills")}</li>
   </ol>`,
-  facts:{"What you get":"Each agent as a subagent (named team:agent) with its model tier, plus every portable skill as a /team:skill command.","Update":"Automatic when the marketplace refreshes, or run claude plugin marketplace update company-agents.","Requires":"Claude Code with plugin support."}},
+  facts:{"What you get":"Each agent as a subagent (named team:agent) with its model tier, plus every portable skill as a /team:skill command.","Update":"Automatic when the marketplace refreshes, or run claude plugin marketplace update agents-for-all.","Requires":"Claude Code with plugin support."}},
  {id:"cowork", name:"Claude Cowork", body:`
   <ol class="steps">
    <li><h4>Download a team plugin</h4><p>Each team is a ready-made zip file:</p>
@@ -505,7 +505,7 @@ const PLATFORMS = [
   facts:{"What you get":"The same team plugins as Claude Code: subagents and skills.","Update":"Download the new zip and upload it again.","Requires":"A Claude plan with Cowork."}},
  {id:"codex", name:"Codex", body:`
   <ol class="steps">
-   <li><h4>Add the marketplace and install skills</h4><p>Codex reads the same marketplace as Claude Code. Plugins bring the skills.</p>${codeBlock("codex plugin marketplace add "+REPO+"\ncodex plugin add engineering@company-agents\ncodex plugin add help-skills@company-agents\n# also: planning, executives, research-writing, design, council")}</li>
+   <li><h4>Add the marketplace and install skills</h4><p>Codex reads the same marketplace as Claude Code. Plugins bring the skills.</p>${codeBlock("codex plugin marketplace add "+REPO+"\ncodex plugin add engineering@agents-for-all\ncodex plugin add help-skills@agents-for-all\n# also: planning, executives, research-writing, design, council")}</li>
    <li><h4>Install the agents</h4><p>Codex can't load agents from plugins yet, so the agents are plain files that the script copies into <code>~/.codex/agents/</code>.</p>${codeBlock("git clone https://github.com/"+REPO+".git\n./agents-for-all/codex/install-agents.sh\n# or only some:\n./agents-for-all/codex/install-agents.sh --only cto backend-engineer")}</li>
    <li><h4>Use them</h4><p>Agent names use underscores in Codex:</p>${codeBlock("Have backend_engineer design the API and reviewer check it for missing tests.")}<p>List your skills with <code>$help-skills</code>.</p></li>
   </ol>`,
@@ -579,7 +579,7 @@ function renderOrg(cat){
 
 function installSnippet(a){
   const team = a.team;
-  return codeBlock(`# Claude Code\nclaude plugin install ${team}@company-agents\n# Hermes (from a clone of the repo)\nhermes profile install ./hermes/${a.name}\n# OpenClaw\nopenclaw templates add ./openclaw/${a.name}`);
+  return codeBlock(`# Claude Code\nclaude plugin install ${team}@agents-for-all\n# Hermes (from a clone of the repo)\nhermes profile install ./hermes/${a.name}\n# OpenClaw\nopenclaw templates add ./openclaw/${a.name}`);
 }
 function showAgent(cat, name){
   const a = cat.agents.find(x => x.name===name); if(!a) return;

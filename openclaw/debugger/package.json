@@ -1,5 +1,5 @@
 {
-  "name": "company-agents-debugger",
+  "name": "agents-for-all-debugger",
   "version": "1.0.0",
   "description": "Systematic debugger \u2014 finds root causes before fixing. Expert in error investigation, reproduction, and test-driven debugging.",
   "license": "MIT",

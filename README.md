@@ -1,4 +1,4 @@
-# Company Agents
+# Agents for All
 
 **44 ready-made AI agents, organised as a company, that install natively into Hermes, Claude Code, Claude Cowork, Codex, OpenClaw, Paperclip, ElizaOS and Grok Bot.**
 
@@ -22,8 +22,8 @@ It lists every skill available in your current session in two sections. **Import
 
 | Platform | Command |
 |---|---|
-| **Claude Code** | `claude plugin marketplace add 8ven0m8/agents-for-all`, then `claude plugin install engineering@company-agents` (plus any other team, and `help-skills@company-agents`) |
-| **Codex** | `codex plugin marketplace add 8ven0m8/agents-for-all`, `codex plugin add engineering@company-agents`, then `codex/install-agents.sh` for the agents |
+| **Claude Code** | `claude plugin marketplace add 8ven0m8/agents-for-all`, then `claude plugin install engineering@agents-for-all` (plus any other team, and `help-skills@agents-for-all`) |
+| **Codex** | `codex plugin marketplace add 8ven0m8/agents-for-all`, `codex plugin add engineering@agents-for-all`, then `codex/install-agents.sh` for the agents |
 | **Hermes** | `git clone` this repo, then `hermes/install-all.sh` |
 | **Claude Cowork** | Upload a team zip from [`claude/dist/`](claude/dist) under Customize → Plugins |
 | **OpenClaw** | `openclaw templates add ./openclaw/<agent>`, or `openclaw/install-all.sh` |

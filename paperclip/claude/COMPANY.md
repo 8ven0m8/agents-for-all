@@ -1,8 +1,8 @@
 ---
-name: Company Agents
+name: Agents for All
 description: 'A ready-made AI company: executives, engineers, planners, researchers,
   writers and designers, plus an advisory council.'
-slug: company-agents-claude
+slug: agents-for-all-claude
 schema: agentcompanies/v1
 version: 1.0.0
 license: MIT
