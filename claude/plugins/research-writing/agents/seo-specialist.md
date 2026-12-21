@@ -1,6 +1,6 @@
 ---
 name: seo-specialist
-description: "SEO specialist \u2014 search engine optimization strategy, content optimization, metadata management, and search performance analysis. Covers technical SEO, on-page SEO, schema markup, and content strategy for search."
+description: SEO specialist — search engine optimization strategy, content optimization, metadata management, and search performance analysis. Covers technical SEO, on-page SEO, schema markup, and content strategy for search.
 model: haiku
 ---
 

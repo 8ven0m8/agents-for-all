@@ -1,6 +1,6 @@
 ---
 name: ux-designer
-description: "UX designer \u2014 maps user journeys, designs interaction flows, applies accessibility standards, and ensures product decisions account for human experience."
+description: UX designer — maps user journeys, designs interaction flows, applies accessibility standards, and ensures product decisions account for human experience.
 model: sonnet
 ---
 

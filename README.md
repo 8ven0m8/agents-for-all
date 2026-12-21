@@ -1,6 +1,6 @@
 # Agents for All
 
-**44 ready-made AI agents, organised as a company, that install natively into Hermes, Claude Code, Claude Cowork, Codex, OpenClaw, Paperclip, ElizaOS and Grok Bot.**
+**44 ready-made AI agents, organised as a company, that install natively into Hermes, Claude Code, Claude Cowork, Codex, Pi, OpenClaw, Paperclip, ElizaOS and Grok Bot.**
 
 📖 **Docs, install guides and the full agent and skill catalog: [agents.pranjalsapkota.com.np](https://agents.pranjalsapkota.com.np)**
 
@@ -24,6 +24,7 @@ It lists every skill available in your current session in two sections. **Import
 |---|---|
 | **Claude Code** | `claude plugin marketplace add 8ven0m8/agents-for-all`, then `claude plugin install engineering@agents-for-all` (plus any other team, and `help-skills@agents-for-all`) |
 | **Codex** | `codex plugin marketplace add 8ven0m8/agents-for-all`, `codex plugin add engineering@agents-for-all`, then `codex/install-agents.sh` for the agents |
+| **Pi** | `pi install git:github.com/8ven0m8/agents-for-all`, then `/company`, `/council` or ask Pi to delegate to any agent |
 | **Hermes** | `git clone` this repo, then `hermes/install-all.sh` |
 | **Claude Cowork** | Upload a team zip from [`claude/dist/`](claude/dist) under Customize → Plugins |
 | **OpenClaw** | `openclaw templates add ./openclaw/<agent>`, or `openclaw/install-all.sh` |
@@ -36,7 +37,7 @@ Step-by-step guides, and what each platform does and doesn't support, are in the
 ## How it differs from other skill packs
 
 - **Whole agents, not loose skills.** 44 roles with distinct personalities, reporting lines and the right skills for each job, so you ask the CTO or the reviewer, not a generalist.
-- **One source, eight platforms.** Every format is generated from the same agents, so moving between tools doesn't mean starting over.
+- **One source, nine platforms.** Every format is generated from the same agents, so moving between tools doesn't mean starting over.
 - **Used, not just written.** The agents ran real work, and their skills were refined along the way.
 - **A council for decisions.** Optimist, skeptic, realist and ethicist argue it out, a chair runs the vote, and you get a verdict with the reasoning.
 
@@ -70,6 +71,7 @@ hermes/            Hermes agent distributions (the source format)
 claude/plugins/    6 team plugins + help-skills (Claude Code, Cowork, Codex)
 claude/dist/       the same plugins as zips for Cowork
 codex/             custom agent files + install script
+pi/                Pi skills, agents and subagent tool (package.json at the root)
 openclaw/          OpenClaw templates
 paperclip/         company packages (claude_local and hermes_local)
 elizaos/           character files

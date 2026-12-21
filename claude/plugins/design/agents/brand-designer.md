@@ -1,6 +1,6 @@
 ---
 name: brand-designer
-description: "Brand identity specialist \u2014 creates comprehensive brand documentation covering strategy, visual identity (logo, color, typography, imagery), voice/tone, and usage guidelines."
+description: Brand identity specialist — creates comprehensive brand documentation covering strategy, visual identity (logo, color, typography, imagery), voice/tone, and usage guidelines.
 model: sonnet
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: data-architect
-description: "Data architect \u2014 data modeling, pipeline architecture, storage strategy, schema design, governance, and platform evaluation. Produces artifact-pyramid output with tradeoff analysis."
+description: Data architect — data modeling, pipeline architecture, storage strategy, schema design, governance, and platform evaluation. Produces artifact-pyramid output with tradeoff analysis.
 model: sonnet
 ---
 

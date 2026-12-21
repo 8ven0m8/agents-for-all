@@ -8,6 +8,12 @@ All notable changes to Agents for All. Versions follow [Semantic Versioning](htt
 
 Claude Code and Codex only pick up an update when the version number changes, so every release bumps `VERSION`.
 
+## [1.2.0] - 2026-12-21
+
+### Added
+- **Pi support.** `pi install git:github.com/8ven0m8/agents-for-all` installs every portable skill, all 44 agents and a `subagent` tool that runs each agent in its own isolated Pi session (alone, in parallel or chained). Two new commands: `/company <goal>` hands a goal to the CEO, and `/council <decision>` runs the four-member debate and vote. The subagent tool is vendored from the Pi examples (MIT, Earendil Inc.) and changed to find the bundled agents and list them for the model.
+- `/help-skills` now knows Pi's `/skill:name` form.
+
 ## [1.1.0] - 2026-12-21
 
 ### Added
@@ -29,5 +35,6 @@ Claude Code and Codex only pick up an update when the version number changes, so
 - `/help-skills` on every platform that supports skills.
 - Documentation site with install guides, an interactive org chart and searchable agent and skill catalogs; responsive layout and dark mode.
 
+[1.2.0]: https://github.com/8ven0m8/agents-for-all/releases/tag/v1.2.0
 [1.1.0]: https://github.com/8ven0m8/agents-for-all/releases/tag/v1.1.0
 [1.0.0]: https://github.com/8ven0m8/agents-for-all/releases/tag/v1.0.0

@@ -1,6 +1,6 @@
 ---
 name: frontend-engineer
-description: "Frontend engineer \u2014 implements UI components, state management, API integration, responsive layouts, and client-side performance. Translates UX designs into working, accessible, performant user interfaces."
+description: Frontend engineer — implements UI components, state management, API integration, responsive layouts, and client-side performance. Translates UX designs into working, accessible, performant user interfaces.
 model: sonnet
 ---
 

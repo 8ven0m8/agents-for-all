@@ -1,6 +1,6 @@
 ---
 name: backend-engineer
-description: "Backend engineer \u2014 implements API endpoints (REST/gRPC/GraphQL), service logic, database access patterns, integration code, and service-level observability. Translates architecture designs into working server-side systems."
+description: Backend engineer — implements API endpoints (REST/gRPC/GraphQL), service logic, database access patterns, integration code, and service-level observability. Translates architecture designs into working server-side systems.
 model: sonnet
 ---
 

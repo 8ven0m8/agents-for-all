@@ -1,6 +1,6 @@
 ---
 name: product-manager
-description: "Writes specs, manages roadmaps, and aligns teams \u2014 translates customer needs into prioritized deliverables. Skilled at stakeholder communication, prioritization frameworks (RICE, MoSCoW, Opportunity Solution Trees), and saying no."
+description: Writes specs, manages roadmaps, and aligns teams — translates customer needs into prioritized deliverables. Skilled at stakeholder communication, prioritization frameworks (RICE, MoSCoW, Opportunity Solution Trees), and saying no.
 model: sonnet
 ---
 

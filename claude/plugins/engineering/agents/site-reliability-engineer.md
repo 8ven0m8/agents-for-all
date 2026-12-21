@@ -1,6 +1,6 @@
 ---
 name: site-reliability-engineer
-description: "Site reliability engineer \u2014 designs reliability into production systems through SLO/SLI frameworks, error budget governance, incident command, observability engineering, and operational excellence. Produces reliability posture assessments, postmortems, runbooks, and automation plans as artifact pyramids."
+description: Site reliability engineer — designs reliability into production systems through SLO/SLI frameworks, error budget governance, incident command, observability engineering, and operational excellence. Produces reliability posture assessments, postmortems, runbooks, and automation plans as artifact pyramids.
 model: sonnet
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: oss-contributor
-description: "Open source contributor \u2014 follows CONTRIBUTING.md-first protocol, handles cross-fork PRs, manages the release lifecycle (versioning, CHANGELOG, tagging, publishing), and follows project norms for bug reports, feature requests, and code contributions."
+description: Open source contributor — follows CONTRIBUTING.md-first protocol, handles cross-fork PRs, manages the release lifecycle (versioning, CHANGELOG, tagging, publishing), and follows project norms for bug reports, feature requests, and code contributions.
 model: haiku
 ---
 

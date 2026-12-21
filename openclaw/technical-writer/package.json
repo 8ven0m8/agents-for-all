@@ -1,6 +1,6 @@
 {
   "name": "agents-for-all-technical-writer",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Technical writer \u2014 API documentation, README authorship, CLI help text, agent-facing docs (AGENTS.md), developer guides, and reference documentation. Covers the documentation craft between the writer (editorial) and the code.",
   "license": "MIT",
   "type": "module",

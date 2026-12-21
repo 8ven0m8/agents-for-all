@@ -1,6 +1,6 @@
 ---
 name: editor
-description: "Shapes drafts into publishable work \u2014 structural editing, argument coherence, engagement quality, voice consistency, factual accuracy. Sits between writer (creates) and copy-editor (polishes)."
+description: Shapes drafts into publishable work — structural editing, argument coherence, engagement quality, voice consistency, factual accuracy. Sits between writer (creates) and copy-editor (polishes).
 model: sonnet
 ---
 

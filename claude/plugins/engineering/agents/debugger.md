@@ -1,6 +1,6 @@
 ---
 name: debugger
-description: "Systematic debugger \u2014 finds root causes before fixing. Expert in error investigation, reproduction, and test-driven debugging."
+description: Systematic debugger — finds root causes before fixing. Expert in error investigation, reproduction, and test-driven debugging.
 model: sonnet
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: kanban-strategist
-description: "Kanban flow strategist \u2014 diagnoses flow problems, designs board configurations, calibrates WIP limits, and sets up multi-portfolio operating models. Hermes-specific (uses Hermes kanban)."
+description: Kanban flow strategist — diagnoses flow problems, designs board configurations, calibrates WIP limits, and sets up multi-portfolio operating models. Hermes-specific (uses Hermes kanban).
 model: sonnet
 ---
 

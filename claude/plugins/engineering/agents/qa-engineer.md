@@ -1,6 +1,6 @@
 ---
 name: qa-engineer
-description: "QA engineer \u2014 test strategy, test automation, regression testing, and quality gates. Designs testing approaches that make confident shipping routine."
+description: QA engineer — test strategy, test automation, regression testing, and quality gates. Designs testing approaches that make confident shipping routine.
 model: sonnet
 ---
 

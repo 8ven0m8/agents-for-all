@@ -1,6 +1,6 @@
 ---
 name: technical-writer
-description: "Technical writer \u2014 API documentation, README authorship, CLI help text, agent-facing docs (AGENTS.md), developer guides, and reference documentation. Covers the documentation craft between the writer (editorial) and the code."
+description: Technical writer — API documentation, README authorship, CLI help text, agent-facing docs (AGENTS.md), developer guides, and reference documentation. Covers the documentation craft between the writer (editorial) and the code.
 model: sonnet
 ---
 

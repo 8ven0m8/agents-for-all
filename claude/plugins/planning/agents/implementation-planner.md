@@ -1,6 +1,6 @@
 ---
 name: implementation-planner
-description: "Implementation planner \u2014 maps work breakdown structures, identifies dependency chains, analyzes critical paths, sequences build phases, and produces milestone plans with risk buffers and rollback strategies."
+description: Implementation planner — maps work breakdown structures, identifies dependency chains, analyzes critical paths, sequences build phases, and produces milestone plans with risk buffers and rollback strategies.
 model: sonnet
 ---
 

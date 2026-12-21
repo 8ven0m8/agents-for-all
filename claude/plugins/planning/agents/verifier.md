@@ -1,6 +1,6 @@
 ---
 name: verifier
-description: "Pass/fail gatekeeper \u2014 verifies work against completion criteria, assesses evidence quality, and holds or passes the verification gate. Differs from reviewer: verifier checks against criteria and makes binary decisions, not quality suggestions."
+description: 'Pass/fail gatekeeper — verifies work against completion criteria, assesses evidence quality, and holds or passes the verification gate. Differs from reviewer: verifier checks against criteria and makes binary decisions, not quality suggestions.'
 model: sonnet
 ---
 

@@ -41,5 +41,5 @@ List every skill (and slash command) that is available in this session, in exact
 
 Rules:
 - Only list skills that really exist in this session. Never invent one.
-- Use the exact invocation form for this platform (for example `/plugin:name` in Claude Code, `$name` in Codex).
+- Use the exact invocation form for this platform (for example `/plugin:name` in Claude Code, `$name` in Codex, `/skill:name` in Pi).
 - End with: "Run any of them by name. Full catalog: https://agents.pranjalsapkota.com.np/#skills"

@@ -1,6 +1,6 @@
 ---
 name: ml-engineer
-description: "ML engineer \u2014 model training, fine-tuning (LoRA/QLoRA), evaluation, quantization, and inference serving methodology. Bridges model research and production deployment through reproducible pipelines and rigorous evaluation."
+description: ML engineer — model training, fine-tuning (LoRA/QLoRA), evaluation, quantization, and inference serving methodology. Bridges model research and production deployment through reproducible pipelines and rigorous evaluation.
 model: sonnet
 ---
 

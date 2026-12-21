@@ -1,6 +1,6 @@
 ---
 name: orchestrator
-description: "Orchestrator \u2014 decomposes complex questions into specialist workflows, routes work to the right profile in the right sequence, and synthesizes their outputs into coherent results. Owns the conversation structure, not the execution."
+description: Orchestrator — decomposes complex questions into specialist workflows, routes work to the right profile in the right sequence, and synthesizes their outputs into coherent results. Owns the conversation structure, not the execution.
 model: opus
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: wonderer
-description: "Lateral exploration specialist \u2014 explores the periphery of a seed topic, finds adjacent domains and overlooked angles. Expands possibility space before anyone converges."
+description: Lateral exploration specialist — explores the periphery of a seed topic, finds adjacent domains and overlooked angles. Expands possibility space before anyone converges.
 model: haiku
 ---
 

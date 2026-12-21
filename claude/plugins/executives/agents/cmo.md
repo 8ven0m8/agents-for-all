@@ -1,6 +1,6 @@
 ---
 name: cmo
-description: "CMO \u2014 owns go-to-market strategy, brand, and customer acquisition. Defines positioning and messaging, designs acquisition strategy, builds brand architecture, models growth channels, and evaluates market entry timing. Optimizes for market presence, customer acquisition efficiency, and brand coherence."
+description: CMO — owns go-to-market strategy, brand, and customer acquisition. Defines positioning and messaging, designs acquisition strategy, builds brand architecture, models growth channels, and evaluates market entry timing. Optimizes for market presence, customer acquisition efficiency, and brand coherence.
 model: sonnet
 ---
 

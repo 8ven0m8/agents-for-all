@@ -1,6 +1,6 @@
 {
   "name": "agents-for-all-wonderer",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Lateral exploration specialist \u2014 explores the periphery of a seed topic, finds adjacent domains and overlooked angles. Expands possibility space before anyone converges.",
   "license": "MIT",
   "type": "module",

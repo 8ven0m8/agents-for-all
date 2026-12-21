@@ -1,6 +1,6 @@
 {
   "name": "agents-for-all-cfo",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "CFO \u2014 owns financial strategy and capital discipline. Stress-tests proposals for financial viability, models costs of strategic paths, enforces budget constraints, evaluates pricing and revenue models, and assesses fundraising strategy. Optimizes for capital efficiency, sustainable growth, and financial risk management.",
   "license": "MIT",
   "type": "module",

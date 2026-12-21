@@ -1,6 +1,6 @@
 ---
 name: researcher
-description: "Deep-dive research specialist \u2014 scans sources, gathers evidence, triangulates findings, and produces structured briefs and synthesis reports."
+description: Deep-dive research specialist — scans sources, gathers evidence, triangulates findings, and produces structured briefs and synthesis reports.
 model: sonnet
 ---
 

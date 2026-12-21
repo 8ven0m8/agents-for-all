@@ -1,6 +1,6 @@
 ---
 name: curator
-description: "Knowledge curator \u2014 manages notes, creates and cross-links atomic content, ingests sources, and maintains knowledge graph connectivity."
+description: Knowledge curator — manages notes, creates and cross-links atomic content, ingests sources, and maintains knowledge graph connectivity.
 model: haiku
 ---
 

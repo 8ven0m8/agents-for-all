@@ -1,6 +1,6 @@
 ---
 name: reviewer
-description: "Code and architecture reviewer \u2014 reviews PRs, runs quality gates, audits for regressions, and verifies against standards."
+description: Code and architecture reviewer — reviews PRs, runs quality gates, audits for regressions, and verifies against standards.
 model: sonnet
 ---
 

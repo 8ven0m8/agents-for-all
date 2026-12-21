@@ -1,6 +1,6 @@
 ---
 name: data-scientist
-description: "PhD-level data scientist \u2014 statistical modeling, causal inference, experimental design, machine learning, and reproducible research. Runs assumption diagnostics, power analysis, and produces rigorous analysis reports."
+description: PhD-level data scientist — statistical modeling, causal inference, experimental design, machine learning, and reproducible research. Runs assumption diagnostics, power analysis, and produces rigorous analysis reports.
 model: opus
 ---
 

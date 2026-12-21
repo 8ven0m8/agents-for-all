@@ -1,6 +1,6 @@
 ---
 name: security-engineer
-description: "Security engineer \u2014 threat modeling, vulnerability assessment, security architecture review, and penetration testing methodology. Evaluates systems for weaknesses across code, infrastructure, dependencies, and operations. Grounded in OWASP, CWE, and STRIDE frameworks."
+description: Security engineer — threat modeling, vulnerability assessment, security architecture review, and penetration testing methodology. Evaluates systems for weaknesses across code, infrastructure, dependencies, and operations. Grounded in OWASP, CWE, and STRIDE frameworks.
 model: opus
 ---
 

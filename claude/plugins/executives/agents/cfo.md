@@ -1,6 +1,6 @@
 ---
 name: cfo
-description: "CFO \u2014 owns financial strategy and capital discipline. Stress-tests proposals for financial viability, models costs of strategic paths, enforces budget constraints, evaluates pricing and revenue models, and assesses fundraising strategy. Optimizes for capital efficiency, sustainable growth, and financial risk management."
+description: CFO — owns financial strategy and capital discipline. Stress-tests proposals for financial viability, models costs of strategic paths, enforces budget constraints, evaluates pricing and revenue models, and assesses fundraising strategy. Optimizes for capital efficiency, sustainable growth, and financial risk management.
 model: sonnet
 ---
 

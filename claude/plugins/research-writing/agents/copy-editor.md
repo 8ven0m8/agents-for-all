@@ -1,6 +1,6 @@
 ---
 name: copy-editor
-description: "Line-level editor \u2014 grammar, punctuation, consistency, style guide enforcement, and proofreading. Sits after editor (structure) and before verifier (publication gate)."
+description: Line-level editor — grammar, punctuation, consistency, style guide enforcement, and proofreading. Sits after editor (structure) and before verifier (publication gate).
 model: haiku
 ---
 
