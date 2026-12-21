@@ -25,7 +25,6 @@
   --council:#7A3E65; --executives:#1F3A5F; --engineering:#0F766E; --planning:#A16207; --research-writing:#4D7C0F; --design:#BE185D;
   --focus:#2563EB; --code:#0E1726; --code-ink:#DCE6F2;
   --tint:#FFFFFF; --on-ink:#FFFFFF; --on-c:#FFFFFF; --header-bg:rgba(242,245,248,.92); --shadow:rgba(27,42,65,.55); --code-border:transparent;
-  --dot:#0F766E;
   color-scheme:light;
   --display:"Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
   --body:"Atkinson Hyperlegible", ui-sans-serif, system-ui, sans-serif;
@@ -36,7 +35,6 @@
   --council:#D697C1; --executives:#93B8EA; --engineering:#34D3BE; --planning:#F2B652; --research-writing:#A3D663; --design:#F47BB9;
   --focus:#6EA8FE; --code:#080C12; --code-ink:#DCE6F2;
   --tint:#151E29; --on-ink:#0E141C; --on-c:#0E141C; --header-bg:rgba(14,20,28,.9); --shadow:rgba(0,0,0,.7); --code-border:#263343;
-  --dot:#34D3BE;
   color-scheme:dark;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
@@ -44,7 +42,6 @@
   --council:#D697C1; --executives:#93B8EA; --engineering:#34D3BE; --planning:#F2B652; --research-writing:#A3D663; --design:#F47BB9;
   --focus:#6EA8FE; --code:#080C12; --code-ink:#DCE6F2;
   --tint:#151E29; --on-ink:#0E141C; --on-c:#0E141C; --header-bg:rgba(14,20,28,.9); --shadow:rgba(0,0,0,.7); --code-border:#263343;
-  --dot:#34D3BE;
   color-scheme:dark;
 }}
 *{box-sizing:border-box}
@@ -71,18 +68,28 @@ section{padding:88px 0;border-top:1px solid var(--rule)}
 header.top{position:sticky;top:0;z-index:20;background:var(--header-bg);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
 header.top .wrap{display:flex;align-items:center;gap:28px;height:62px}
 .brand{font-family:var(--display);font-weight:800;font-size:1.15rem;text-decoration:none;display:flex;align-items:center;gap:10px}
-.dot{display:inline-block;line-height:0;flex:none}
-.dot svg{width:100%;height:100%;display:block}
-.brand .dot{width:28px;height:28px}
-.org-wrap{position:relative;padding-top:44px}
-.org-wrap .peek{position:absolute;top:0;right:34px;width:64px;height:64px;z-index:0}
+.brand .logo{width:30px;height:32px;display:block}
+.org-wrap{position:relative;padding-top:104px}
+.org-wrap .mascot{position:absolute;top:0;right:30px;width:112px;height:auto;z-index:2;pointer-events:none}
 .org-wrap .org{z-index:1}
-.dot-blink .eyes{transform-box:fill-box;transform-origin:center;animation:blink 7s infinite}
-@keyframes blink{0%,94%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
-@media (prefers-reduced-motion:reduce){.dot-blink .eyes{animation:none}}
 .empty{display:flex;align-items:center;gap:14px;color:var(--ink-2);padding:18px 0}
-.empty .dot{width:44px;height:44px}
-footer .dot{width:22px;height:22px;vertical-align:-5px;margin-right:8px}
+.empty img{width:56px;height:auto;flex:none}
+footer .logo{width:22px;height:24px;vertical-align:-6px;margin-right:8px}
+/* platform marks */
+.pmark{display:inline-grid;place-items:center;width:var(--s,20px);height:var(--s,20px);flex:none;vertical-align:middle}
+.pmark img{width:100%;height:100%;object-fit:contain;display:block}
+.pmark.wide{width:auto}
+.pmark.wide img{width:auto;height:calc(var(--s,20px) * .9)}
+.pmark.badge{border:1.5px solid var(--rule);background:var(--wash);border-radius:calc(var(--s,20px) * .28);color:var(--ink-2);font:800 max(9px, calc(var(--s,20px) * .5))/1 var(--body);letter-spacing:-.03em}
+html.is-dark .only-light, html:not(.is-dark) .only-dark{display:none!important}
+.platform-strip .chip-p{display:inline-flex;align-items:center;gap:7px;padding:5px 10px 5px 6px;border:1px solid var(--rule);border-radius:999px;background:var(--panel);color:var(--ink-2);font-size:.86rem;font-weight:700}
+.tab{display:inline-flex;align-items:center;gap:8px}
+aside.facts .art{display:flex;align-items:center;gap:14px;margin:-2px 0 12px}
+aside.facts .art .pmark{--s:56px}
+aside.facts .art img.agent{width:72px;height:72px}
+aside.facts .art p{margin:0;font-size:.85rem;color:var(--ink-3)}
+.matrix thead .pmark{--s:22px;display:grid;margin-bottom:6px}
+.inv .pmark{--s:18px;margin-right:8px}
 nav.main{display:flex;gap:20px;margin-left:auto;font-size:.95rem}
 nav.main a{text-decoration:none;color:var(--ink-2)}
 nav.main a:hover{color:var(--ink)}
@@ -293,7 +300,7 @@ ol.flow li + li::before{content:"";position:absolute;left:-12px;top:22px;width:1
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Agents for All home">
-      <span class="dot" data-dot="brand" aria-hidden="true"></span>
+      <img class="logo" src="favicon.svg" alt="" width="30" height="32">
       Agents for All
     </a>
     <button class="theme-btn" type="button" aria-label="Switch to dark mode" title="Toggle dark mode"><svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M21 14.5A8.5 8.5 0 0 1 9.5 3a8.5 8.5 0 1 0 11.5 11.5Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg></button>
@@ -320,10 +327,10 @@ ol.flow li + li::before{content:"";position:absolute;left:-12px;top:22px;width:1
         <a class="btn primary" href="#install">Install it</a>
         <a class="btn ghost" href="#agents">Meet the agents</a>
       </div>
-      <p class="platform-strip"><b>Works with</b> Hermes, Claude Code, Claude Cowork, Codex, Pi, OpenClaw, Paperclip, ElizaOS and Grok Bot.</p>
+      <p class="platform-strip" id="platform-strip"><b>Works with</b></p>
     </div>
     <div class="org-wrap">
-    <span class="dot peek dot-blink" data-dot="peek" aria-hidden="true"></span>
+    <img class="mascot" src="mascot.svg" alt="" width="112" height="141">
     <div class="org" aria-labelledby="org-title">
       <div class="org-head"><h3 id="org-title">The org chart</h3><p>Select anyone to see what they do.</p></div>
       <div id="org"></div>
@@ -347,7 +354,7 @@ ol.flow li + li::before{content:"";position:absolute;left:-12px;top:22px;width:1
     <p class="scroll-hint">Swipe the table sideways to see every platform.</p>
     <div class="matrix-wrap">
       <table class="matrix">
-        <thead><tr><th scope="col"></th><th scope="col">Hermes</th><th scope="col">Claude Code</th><th scope="col">Cowork</th><th scope="col">Codex</th><th scope="col">Pi</th><th scope="col">OpenClaw</th><th scope="col">Paperclip</th><th scope="col">ElizaOS</th><th scope="col">Grok Bot</th></tr></thead>
+        <thead><tr><th scope="col"></th><th scope="col" data-mark="hermes">Hermes</th><th scope="col" data-mark="claude">Claude Code</th><th scope="col" data-mark="cowork">Cowork</th><th scope="col" data-mark="codex">Codex</th><th scope="col" data-mark="pi">Pi</th><th scope="col" data-mark="openclaw">OpenClaw</th><th scope="col" data-mark="paperclip">Paperclip</th><th scope="col" data-mark="elizaos">ElizaOS</th><th scope="col" data-mark="grok">Grok Bot</th></tr></thead>
         <tbody>
           <tr><th scope="row">Install with</th><td><code>hermes profile install</code></td><td>Plugin marketplace</td><td>Upload a .zip</td><td>Marketplace + script</td><td><code>pi install</code></td><td><code>openclaw templates add</code></td><td><code>paperclipai company import</code></td><td><code>elizaos start --character</code></td><td>Paste a setup message</td></tr>
           <tr><th scope="row">Personality</th><td class="yes">Full</td><td class="yes">Subagent</td><td class="yes">Subagent</td><td class="yes">Custom agent</td><td class="yes">Subagent</td><td class="yes">Agent</td><td class="yes">Employee</td><td class="yes">Character</td><td class="yes">Bot</td></tr>
@@ -370,12 +377,12 @@ ol.flow li + li::before{content:"";position:absolute;left:-12px;top:22px;width:1
       <p class="prose">It only shows skills that really exist in the session you're in, so the list is always accurate for the agent you're talking to.</p>
       <table class="inv" aria-label="How to run help-skills on each platform">
         <tbody>
-          <tr><td>Hermes</td><td><code>/help-skills</code></td></tr>
-          <tr><td>Claude Code and Cowork</td><td><code>/help-skills</code></td></tr>
-          <tr><td>Codex</td><td><code>$help-skills</code></td></tr>
-          <tr><td>Pi</td><td><code>/skill:help-skills</code></td></tr>
-          <tr><td>OpenClaw and Paperclip</td><td>Ask for <code>help-skills</code></td></tr>
-          <tr><td>Grok Bot</td><td>Save the skill, then ask for it</td></tr>
+          <tr><td data-mark="hermes">Hermes</td><td><code>/help-skills</code></td></tr>
+          <tr><td data-mark="claude">Claude Code and Cowork</td><td><code>/help-skills</code></td></tr>
+          <tr><td data-mark="codex">Codex</td><td><code>$help-skills</code></td></tr>
+          <tr><td data-mark="pi">Pi</td><td><code>/skill:help-skills</code></td></tr>
+          <tr><td data-mark="openclaw">OpenClaw and Paperclip</td><td>Ask for <code>help-skills</code></td></tr>
+          <tr><td data-mark="grok">Grok Bot</td><td>Save the skill, then ask for it</td></tr>
         </tbody>
       </table>
       <p class="prose" style="margin-top:14px;color:var(--ink-2)">In Hermes the Important list is a plain text file, <code>help-skills-important.txt</code> in each agent's folder. Edit it to put your own favourites on top.</p>
@@ -518,7 +525,8 @@ build.py           regenerates every platform</pre></div>
 
 <footer>
   <div class="wrap">
-    <p><span class="dot" data-dot="small" aria-hidden="true"></span>MIT licensed. Third-party notices are in <a href="https://github.com/8ven0m8/agents-for-all/blob/main/NOTICE.md">NOTICE.md</a>. Source: <a href="https://github.com/8ven0m8/agents-for-all">github.com/8ven0m8/agents-for-all</a>.</p>
+    <p><img class="logo" src="favicon.svg" alt="" width="22" height="24">MIT licensed. Third-party notices are in <a href="https://github.com/8ven0m8/agents-for-all/blob/main/NOTICE.md">NOTICE.md</a>. Source: <a href="https://github.com/8ven0m8/agents-for-all">github.com/8ven0m8/agents-for-all</a>.</p>
+    <p>Platform names and logos belong to their owners. Agents for All is an independent project, not affiliated with or endorsed by any of them.</p>
   </div>
 </footer>
 
@@ -529,21 +537,31 @@ const REPO = "8ven0m8/agents-for-all";
 const RAW = "https://github.com/" + REPO + "/raw/main/";
 const TEAM_NAME = {council:"Council", executives:"Executives", engineering:"Engineering", planning:"Planning", "research-writing":"Research & writing", design:"Design"};
 const TIER = {opus:"Opus", sonnet:"Sonnet", haiku:"Haiku"};
-function dotSVG(kind){
-  const look = kind === "peek" ? [-1.2, 1.6] : [1.4, 1.2];
-  const sleepy = kind === "sleepy";
-  const eyes = sleepy
-    ? '<path d="M19 33q5 4 10 0M35 33q5 4 10 0" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>'
-    : `<g class="eyes"><ellipse cx="24" cy="32" rx="5.4" ry="6.6" fill="#fff"/><ellipse cx="40" cy="32" rx="5.4" ry="6.6" fill="#fff"/>
-       <circle cx="${24+look[0]}" cy="${32+look[1]}" r="3.2" fill="#1B2A41"/><circle cx="${40+look[0]}" cy="${32+look[1]}" r="3.2" fill="#1B2A41"/>
-       <circle cx="${25.2+look[0]}" cy="${30.6+look[1]}" r="1.1" fill="#fff"/><circle cx="${41.2+look[0]}" cy="${30.6+look[1]}" r="1.1" fill="#fff"/></g>`;
-  const mouth = sleepy ? '<ellipse cx="32" cy="45" rx="2" ry="2.4" fill="#1B2A41"/>' : '<path d="M28.6 43.2q3.4 3.4 6.8 0" fill="none" stroke="#1B2A41" stroke-width="2.2" stroke-linecap="round"/>';
-  return `<svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="34" r="26" fill="var(--dot)"/>
-    <ellipse cx="21" cy="19" rx="7" ry="3.6" fill="#fff" opacity=".22" transform="rotate(-32 21 19)"/>${eyes}
-    <ellipse cx="16.5" cy="42" rx="4.2" ry="2.5" fill="#F9A8D4" opacity=".85"/><ellipse cx="47.5" cy="42" rx="4.2" ry="2.5" fill="#F9A8D4" opacity=".85"/>${mouth}</svg>`;
+// Platform marks. Official artwork only where the project publishes it for reuse (see NOTICE.md);
+// the others get a neutral monogram badge, not their logo.
+const MARKS = {
+  hermes:   {name:"Hermes", light:"platforms/hermes-light.svg", dark:"platforms/hermes-dark.svg"},
+  claude:   {name:"Claude Code", badge:"CC"},
+  cowork:   {name:"Claude Cowork", badge:"CW"},
+  codex:    {name:"Codex", badge:"CX"},
+  pi:       {name:"Pi", src:"platforms/pi.svg"},
+  openclaw: {name:"OpenClaw", src:"platforms/openclaw.svg"},
+  paperclip:{name:"Paperclip", wide:true, light:"platforms/paperclip-black.svg", dark:"platforms/paperclip-white.svg", agent:"platforms/paperclip-agent.webp"},
+  elizaos:  {name:"ElizaOS", src:"platforms/elizaos.svg"},
+  grok:     {name:"Grok Bot", badge:"GB"},
+};
+function markHTML(id, size){
+  const m = MARKS[id], st = size ? ` style="--s:${size}px"` : "";
+  if (m.badge) return `<span class="pmark badge"${st} aria-hidden="true">${m.badge}</span>`;
+  const img = (src, cls) => `<img src="${src}" alt=""${cls ? ` class="${cls}"` : ""} loading="lazy">`;
+  const inner = m.src ? img(m.src) : img(m.light, "only-light") + img(m.dark, "only-dark");
+  return `<span class="pmark${m.wide ? " wide" : ""}"${st} aria-hidden="true">${inner}</span>`;
 }
-const emptyState = msg => `<div class="empty"><span class="dot">${dotSVG("sleepy")}</span><p style="margin:0">${msg}</p></div>`;
-document.querySelectorAll("[data-dot]").forEach(el => el.innerHTML = dotSVG(el.dataset.dot));
+// Paperclip's tab and headers show its official lockup, which already spells the name.
+const markAndName = (id, size) => MARKS[id].wide ? `${markHTML(id, size)}<span class="sr">${MARKS[id].name}</span>` : `${markHTML(id, size)}${MARKS[id].name}`;
+const emptyState = msg => `<div class="empty"><img src="mascot.svg" alt="" width="56" height="70"><p style="margin:0">${msg}</p></div>`;
+document.getElementById("platform-strip").insertAdjacentHTML("beforeend",
+  Object.keys(MARKS).map(id => `<span class="chip-p">${markAndName(id, 20)}</span>`).join(""));
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
 function codeBlock(text){
@@ -633,12 +651,17 @@ const PLATFORMS = [
   facts:{"What you get":"The full personality, and every portable skill once you save it.","Update":"Paste the updated message or skill.","Requires":"Grok Bot."}},
 ];
 
+function factsArt(id){
+  const m = MARKS[id];
+  if (m.agent) return `<div class="art"><img class="agent" src="${m.agent}" alt="" loading="lazy" width="72" height="72"><p>Your agents join Paperclip as employees, with titles and a boss.</p></div>`;
+  return `<div class="art">${markHTML(id)}</div>`;
+}
 function renderInstall(){
   const tabs = document.getElementById("tabs"), panels = document.getElementById("panels");
   PLATFORMS.forEach((p,i) => {
-    tabs.insertAdjacentHTML("beforeend", `<button class="tab" role="tab" id="tab-${p.id}" aria-controls="panel-${p.id}" aria-selected="${i===0}" tabindex="${i===0?0:-1}">${p.name}</button>`);
+    tabs.insertAdjacentHTML("beforeend", `<button class="tab" role="tab" id="tab-${p.id}" aria-controls="panel-${p.id}" aria-selected="${i===0}" tabindex="${i===0?0:-1}">${markAndName(p.id, 20)}</button>`);
     const facts = Object.entries(p.facts).map(([k,v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("");
-    panels.insertAdjacentHTML("beforeend", `<div class="panel" role="tabpanel" id="panel-${p.id}" aria-labelledby="tab-${p.id}" ${i?"hidden":""}><div>${p.body}</div><aside class="facts"><h4>${p.name} at a glance</h4><dl>${facts}</dl></aside></div>`);
+    panels.insertAdjacentHTML("beforeend", `<div class="panel" role="tabpanel" id="panel-${p.id}" aria-labelledby="tab-${p.id}" ${i?"hidden":""}><div>${p.body}</div><aside class="facts">${factsArt(p.id)}<h4>${p.name} at a glance</h4><dl>${facts}</dl></aside></div>`);
   });
   const all = [...tabs.querySelectorAll(".tab")];
   const select = t => { all.forEach(b => { const on = b===t; b.setAttribute("aria-selected", on); b.tabIndex = on?0:-1; document.getElementById(b.getAttribute("aria-controls")).hidden = !on; }); t.focus(); t.scrollIntoView({block:'nearest',inline:'nearest'}); history.replaceState(null,"","#install-"+t.id.slice(4)); };
@@ -730,6 +753,7 @@ function renderSkills(cat){
   btn.addEventListener("click", () => { const o = nav.classList.toggle("open"); btn.setAttribute("aria-expanded", o); btn.textContent = o ? "Close" : "Menu"; });
   nav.addEventListener("click", e => { if(e.target.closest("a")){ nav.classList.remove("open"); btn.setAttribute("aria-expanded", false); btn.textContent = "Menu"; } });
 })();
+document.querySelectorAll("[data-mark]").forEach(el => el.insertAdjacentHTML("afterbegin", markHTML(el.dataset.mark)));
 renderInstall();
 fetch("catalog.json").then(r => r.json()).then(cat => { renderOrg(cat); renderDirectory(cat); renderSkills(cat); showAgent(cat, "cto"); })
   .catch(() => { document.getElementById("org").innerHTML = "<p>The agent catalog didn't load. Open this page through a web server, or browse <a href='https://github.com/"+REPO+"'>the repository</a>.</p>"; });
