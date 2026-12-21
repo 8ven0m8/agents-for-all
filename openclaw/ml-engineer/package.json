@@ -1,0 +1,10 @@
+{
+  "name": "company-agents-ml-engineer",
+  "version": "1.0.0",
+  "description": "ML engineer \u2014 model training, fine-tuning (LoRA/QLoRA), evaluation, quantization, and inference serving methodology. Bridges model research and production deployment through reproducible pipelines and rigorous evaluation.",
+  "license": "MIT",
+  "type": "module",
+  "openclaw": {
+    "template": "CLAW.md"
+  }
+}

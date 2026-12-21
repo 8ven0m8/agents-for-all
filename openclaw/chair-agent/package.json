@@ -1,0 +1,10 @@
+{
+  "name": "company-agents-chair-agent",
+  "version": "1.0.0",
+  "description": "Runs the Democratic Council: frames the motion, moderates four debate rounds, tallies the vote and writes the verdict. Never argues a side.",
+  "license": "MIT",
+  "type": "module",
+  "openclaw": {
+    "template": "CLAW.md"
+  }
+}

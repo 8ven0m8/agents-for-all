@@ -1,0 +1,13 @@
+name: clo
+version: 1.0.0
+description: "CLO/General Counsel \u2014 owns legal strategy, regulatory risk, and\
+  \ IP protection. Flags regulatory exposure in proposals, evaluates open-source license\
+  \ compatibility, assesses contract and liability risk, designs IP protection strategy,\
+  \ and reviews for compliance with relevant frameworks. Optimizes for legal risk\
+  \ minimization, regulatory compliance, and IP defensibility."
+author: 8ven0m8
+license: MIT
+env_requires:
+- name: ANTHROPIC_API_KEY
+  description: Anthropic API key
+  required: true

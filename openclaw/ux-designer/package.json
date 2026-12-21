@@ -1,0 +1,10 @@
+{
+  "name": "company-agents-ux-designer",
+  "version": "1.0.0",
+  "description": "UX designer \u2014 maps user journeys, designs interaction flows, applies accessibility standards, and ensures product decisions account for human experience.",
+  "license": "MIT",
+  "type": "module",
+  "openclaw": {
+    "template": "CLAW.md"
+  }
+}

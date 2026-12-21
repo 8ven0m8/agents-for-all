@@ -1,0 +1,354 @@
+schema: paperclip/v1
+agents:
+  chair-agent:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  optimistic-agent:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  skeptic-agent:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  realistic-agent:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  ethicist-agent:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  ceo:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  cfo:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  cto:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  coo:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  cmo:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  cpo:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  chro:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  clo:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  chief-of-staff:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  backend-engineer:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  frontend-engineer:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  platform-engineer:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  data-engineer:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  ml-engineer:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  site-reliability-engineer:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  security-engineer:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  qa-engineer:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  debugger:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  oss-contributor:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  technical-architect:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  data-architect:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  implementation-planner:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  spec-driven-development:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  product-manager:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  orchestrator:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  kanban-strategist:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  reviewer:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  verifier:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  researcher:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  data-scientist:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  wonderer:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  writer:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  editor:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  copy-editor:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  technical-writer:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  seo-specialist:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  curator:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  ux-designer:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  brand-designer:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional

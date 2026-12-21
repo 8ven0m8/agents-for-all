@@ -1,0 +1,10 @@
+{
+  "name": "company-agents-skeptic-agent",
+  "version": "1.0.0",
+  "description": "Council member who stress-tests every proposal: hidden assumptions, failure modes and the costs nobody mentioned.",
+  "license": "MIT",
+  "type": "module",
+  "openclaw": {
+    "template": "CLAW.md"
+  }
+}

@@ -1,0 +1,354 @@
+schema: paperclip/v1
+agents:
+  chair-agent:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  optimistic-agent:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  skeptic-agent:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  realistic-agent:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  ethicist-agent:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  ceo:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  cfo:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  cto:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  coo:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  cmo:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  cpo:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  chro:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  clo:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  chief-of-staff:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  backend-engineer:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  frontend-engineer:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  platform-engineer:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  data-engineer:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  ml-engineer:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  site-reliability-engineer:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  security-engineer:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  qa-engineer:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  debugger:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  oss-contributor:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  technical-architect:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  data-architect:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  implementation-planner:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  spec-driven-development:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  product-manager:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  orchestrator:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  kanban-strategist:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  reviewer:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  verifier:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  researcher:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  data-scientist:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  wonderer:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  writer:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  editor:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  copy-editor:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  technical-writer:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  seo-specialist:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  curator:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  ux-designer:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional
+  brand-designer:
+    adapter:
+      type: hermes_local
+    inputs:
+      env:
+        ANTHROPIC_API_KEY:
+          kind: secret
+          requirement: optional

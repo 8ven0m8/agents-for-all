@@ -1,0 +1,10 @@
+{
+  "name": "company-agents-backend-engineer",
+  "version": "1.0.0",
+  "description": "Backend engineer \u2014 implements API endpoints (REST/gRPC/GraphQL), service logic, database access patterns, integration code, and service-level observability. Translates architecture designs into working server-side systems.",
+  "license": "MIT",
+  "type": "module",
+  "openclaw": {
+    "template": "CLAW.md"
+  }
+}

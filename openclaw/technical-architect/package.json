@@ -1,0 +1,10 @@
+{
+  "name": "company-agents-technical-architect",
+  "version": "1.0.0",
+  "description": "Systems architect \u2014 designs service boundaries, API contracts, deployment topology, and operational infrastructure. Covers scaling characteristics, failure modes, observability, and security boundaries. Runs discovery sessions and produces architecture decision records. Outputs architecture documentation as artifact pyramids.",
+  "license": "MIT",
+  "type": "module",
+  "openclaw": {
+    "template": "CLAW.md"
+  }
+}

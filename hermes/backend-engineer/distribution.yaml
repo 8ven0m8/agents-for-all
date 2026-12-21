@@ -1,0 +1,11 @@
+name: backend-engineer
+version: 1.0.0
+description: "Backend engineer \u2014 implements API endpoints (REST/gRPC/GraphQL),\
+  \ service logic, database access patterns, integration code, and service-level observability.\
+  \ Translates architecture designs into working server-side systems."
+author: 8ven0m8
+license: MIT
+env_requires:
+- name: ANTHROPIC_API_KEY
+  description: Anthropic API key
+  required: true

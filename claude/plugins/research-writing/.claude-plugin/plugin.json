@@ -1,0 +1,17 @@
+{
+  "name": "research-writing",
+  "version": "1.0.0",
+  "description": "Research, data science, writing, editing, SEO and curation.",
+  "author": {
+    "name": "8ven0m8",
+    "url": "https://github.com/8ven0m8/agents-for-all"
+  },
+  "homepage": "https://agents.pranjalsapkota.com.np",
+  "repository": "https://github.com/8ven0m8/agents-for-all",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "skills",
+    "research-writing"
+  ]
+}

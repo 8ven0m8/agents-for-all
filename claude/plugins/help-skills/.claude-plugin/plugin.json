@@ -1,0 +1,17 @@
+{
+  "name": "help-skills",
+  "version": "1.0.0",
+  "description": "The /help-skills command: lists your skills as Important and Others.",
+  "author": {
+    "name": "8ven0m8",
+    "url": "https://github.com/8ven0m8/agents-for-all"
+  },
+  "homepage": "https://agents.pranjalsapkota.com.np",
+  "repository": "https://github.com/8ven0m8/agents-for-all",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "skills",
+    "help-skills"
+  ]
+}

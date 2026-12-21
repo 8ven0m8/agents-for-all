@@ -1,0 +1,11 @@
+name: kanban-strategist
+version: 1.0.0
+description: "Kanban flow strategist \u2014 diagnoses flow problems, designs board\
+  \ configurations, calibrates WIP limits, and sets up multi-portfolio operating models.\
+  \ Hermes-specific (uses Hermes kanban)."
+author: 8ven0m8
+license: MIT
+env_requires:
+- name: ANTHROPIC_API_KEY
+  description: Anthropic API key
+  required: true

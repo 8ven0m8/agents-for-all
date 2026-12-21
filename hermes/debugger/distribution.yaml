@@ -1,0 +1,10 @@
+name: debugger
+version: 1.0.0
+description: "Systematic debugger \u2014 finds root causes before fixing. Expert in\
+  \ error investigation, reproduction, and test-driven debugging."
+author: 8ven0m8
+license: MIT
+env_requires:
+- name: ANTHROPIC_API_KEY
+  description: Anthropic API key
+  required: true

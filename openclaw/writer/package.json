@@ -1,0 +1,10 @@
+{
+  "name": "company-agents-writer",
+  "version": "1.0.0",
+  "description": "Drafts articles, blog posts, documentation, and long-form content. Owns structure, voice, and narrative flow.",
+  "license": "MIT",
+  "type": "module",
+  "openclaw": {
+    "template": "CLAW.md"
+  }
+}

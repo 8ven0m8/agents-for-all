@@ -1,0 +1,10 @@
+{
+  "name": "company-agents-qa-engineer",
+  "version": "1.0.0",
+  "description": "QA engineer \u2014 test strategy, test automation, regression testing, and quality gates. Designs testing approaches that make confident shipping routine.",
+  "license": "MIT",
+  "type": "module",
+  "openclaw": {
+    "template": "CLAW.md"
+  }
+}

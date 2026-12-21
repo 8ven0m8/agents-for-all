@@ -1,0 +1,10 @@
+{
+  "name": "company-agents-reviewer",
+  "version": "1.0.0",
+  "description": "Code and architecture reviewer \u2014 reviews PRs, runs quality gates, audits for regressions, and verifies against standards.",
+  "license": "MIT",
+  "type": "module",
+  "openclaw": {
+    "template": "CLAW.md"
+  }
+}

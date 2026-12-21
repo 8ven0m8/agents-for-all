@@ -1,0 +1,10 @@
+{
+  "name": "company-agents-optimistic-agent",
+  "version": "1.0.0",
+  "description": "Council member who argues for the strongest realistic upside of a proposal and turns risks into paths forward.",
+  "license": "MIT",
+  "type": "module",
+  "openclaw": {
+    "template": "CLAW.md"
+  }
+}

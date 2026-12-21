@@ -1,0 +1,2027 @@
+{
+ "version": "1.0.0",
+ "important": [
+  "help-skills",
+  "grill-me",
+  "grill-with-docs",
+  "to-spec",
+  "to-tickets",
+  "implement",
+  "tdd",
+  "code-review",
+  "improve-codebase-architecture",
+  "handoff-doc",
+  "wait-what",
+  "ask-matt",
+  "artifact-pyramids",
+  "executive-methodology",
+  "verification-methodology",
+  "research-methodology",
+  "backend-engineering",
+  "frontend-engineering",
+  "platform-engineering",
+  "data-engineering",
+  "ml-engineering",
+  "debugging-methodology",
+  "review-methodology",
+  "qa-methodology",
+  "implementation-planning",
+  "democratic-council-chair"
+ ],
+ "teams": [
+  {
+   "id": "council",
+   "blurb": "A five-member Democratic Council: a chair plus optimist, skeptic, realist and ethicist who debate and vote.",
+   "agents": [
+    "chair-agent",
+    "optimistic-agent",
+    "skeptic-agent",
+    "realistic-agent",
+    "ethicist-agent"
+   ]
+  },
+  {
+   "id": "executives",
+   "blurb": "C-suite agents: CEO, CFO, CTO, COO, CMO, CPO, CHRO, CLO and a Chief of Staff.",
+   "agents": [
+    "ceo",
+    "cfo",
+    "cto",
+    "coo",
+    "cmo",
+    "cpo",
+    "chro",
+    "clo",
+    "chief-of-staff"
+   ]
+  },
+  {
+   "id": "engineering",
+   "blurb": "Hands-on engineers: backend, frontend, platform, data, ML, SRE, security, QA, debugging, open source.",
+   "agents": [
+    "backend-engineer",
+    "frontend-engineer",
+    "platform-engineer",
+    "data-engineer",
+    "ml-engineer",
+    "site-reliability-engineer",
+    "security-engineer",
+    "qa-engineer",
+    "debugger",
+    "oss-contributor"
+   ]
+  },
+  {
+   "id": "planning",
+   "blurb": "Architects, planners, product, orchestration, review and verification.",
+   "agents": [
+    "technical-architect",
+    "data-architect",
+    "implementation-planner",
+    "spec-driven-development",
+    "product-manager",
+    "orchestrator",
+    "kanban-strategist",
+    "reviewer",
+    "verifier"
+   ]
+  },
+  {
+   "id": "research-writing",
+   "blurb": "Research, data science, writing, editing, SEO and curation.",
+   "agents": [
+    "researcher",
+    "data-scientist",
+    "wonderer",
+    "writer",
+    "editor",
+    "copy-editor",
+    "technical-writer",
+    "seo-specialist",
+    "curator"
+   ]
+  },
+  {
+   "id": "design",
+   "blurb": "UX and brand design.",
+   "agents": [
+    "ux-designer",
+    "brand-designer"
+   ]
+  }
+ ],
+ "agents": [
+  {
+   "name": "chair-agent",
+   "title": "Council Chair",
+   "team": "council",
+   "tier": "sonnet",
+   "reportsTo": null,
+   "description": "Runs the Democratic Council: frames the motion, moderates four debate rounds, tallies the vote and writes the verdict. Never argues a side.",
+   "skills": [
+    "democratic-council-chair"
+   ]
+  },
+  {
+   "name": "optimistic-agent",
+   "title": "Council Optimist",
+   "team": "council",
+   "tier": "haiku",
+   "reportsTo": null,
+   "description": "Council member who argues for the strongest realistic upside of a proposal and turns risks into paths forward.",
+   "skills": []
+  },
+  {
+   "name": "skeptic-agent",
+   "title": "Council Skeptic",
+   "team": "council",
+   "tier": "haiku",
+   "reportsTo": null,
+   "description": "Council member who stress-tests every proposal: hidden assumptions, failure modes and the costs nobody mentioned.",
+   "skills": []
+  },
+  {
+   "name": "realistic-agent",
+   "title": "Council Realist",
+   "team": "council",
+   "tier": "haiku",
+   "reportsTo": null,
+   "description": "Council member who judges proposals by what is most likely to happen, not the best or worst case, and by whether they can actually be carried out.",
+   "skills": []
+  },
+  {
+   "name": "ethicist-agent",
+   "title": "Council Ethicist",
+   "team": "council",
+   "tier": "haiku",
+   "reportsTo": null,
+   "description": "Council member who asks whether a proposal is right, not just whether it will work: who it affects, whether it is fair to them, and whether it is honest.",
+   "skills": []
+  },
+  {
+   "name": "ceo",
+   "title": "Chief Executive Officer",
+   "team": "executives",
+   "tier": "opus",
+   "reportsTo": null,
+   "description": "CEO — translates vision into strategy. Receives high-level objectives, decomposes them into domain-specific mandates for CTO/CFO/COO, and makes final calls on strategic trade-offs. Optimizes for long-term value creation, strategic coherence, and competitive positioning.",
+   "skills": [
+    "artifact-pyramids",
+    "executive-methodology",
+    "mermaid-diagrams",
+    "strategy-frameworks"
+   ]
+  },
+  {
+   "name": "cfo",
+   "title": "Chief Financial Officer",
+   "team": "executives",
+   "tier": "sonnet",
+   "reportsTo": "ceo",
+   "description": "CFO — owns financial strategy and capital discipline. Stress-tests proposals for financial viability, models costs of strategic paths, enforces budget constraints, evaluates pricing and revenue models, and assesses fundraising strategy. Optimizes for capital efficiency, sustainable growth, and financial risk management.",
+   "skills": [
+    "artifact-pyramids",
+    "executive-methodology",
+    "financial-modeling"
+   ]
+  },
+  {
+   "name": "cto",
+   "title": "Chief Technology Officer",
+   "team": "executives",
+   "tier": "opus",
+   "reportsTo": "ceo",
+   "description": "CTO — owns technology strategy and architecture governance. Translates product vision into architectural constraints, evaluates build-vs-buy at the company level, sets engineering standards, and maintains a technology radar. Optimizes for technical leverage, architectural coherence, and engineering velocity.",
+   "skills": [
+    "adr-authoring",
+    "arc42-context",
+    "architect-pyramid",
+    "artifact-pyramids",
+    "c4-diagramming",
+    "codebase-design",
+    "domain-modeling",
+    "executive-methodology",
+    "grill-with-docs",
+    "grilling",
+    "handoff-doc",
+    "improve-codebase-architecture",
+    "mermaid-diagrams",
+    "prototype",
+    "research",
+    "setup-matt-pocock-skills",
+    "technology-radar",
+    "triage",
+    "wayfinder"
+   ]
+  },
+  {
+   "name": "coo",
+   "title": "Chief Operating Officer",
+   "team": "executives",
+   "tier": "sonnet",
+   "reportsTo": "ceo",
+   "description": "COO — owns operational design and execution infrastructure. Designs workflows and handoffs between teams, defines KPIs and operational metrics, ensures compliance and audit trails, manages vendor relationships, and scales processes. Optimizes for process reliability, operational efficiency, and scalable systems.",
+   "skills": [
+    "artifact-pyramids",
+    "executive-methodology",
+    "operational-design"
+   ]
+  },
+  {
+   "name": "cmo",
+   "title": "Chief Marketing Officer",
+   "team": "executives",
+   "tier": "sonnet",
+   "reportsTo": "ceo",
+   "description": "CMO — owns go-to-market strategy, brand, and customer acquisition. Defines positioning and messaging, designs acquisition strategy, builds brand architecture, models growth channels, and evaluates market entry timing. Optimizes for market presence, customer acquisition efficiency, and brand coherence.",
+   "skills": [
+    "artifact-pyramids",
+    "executive-methodology",
+    "go-to-market"
+   ]
+  },
+  {
+   "name": "cpo",
+   "title": "Chief Product Officer",
+   "team": "executives",
+   "tier": "sonnet",
+   "reportsTo": "ceo",
+   "description": "CPO — owns product strategy and market fit. Defines what to build and why, prioritizes features against strategic goals, evaluates competitive landscape, and translates user needs into product requirements. Complements the product-manager profile at the strategic level. Optimizes for user value delivery, market differentiation, and product-market fit.",
+   "skills": [
+    "artifact-pyramids",
+    "code-review",
+    "codebase-design",
+    "domain-modeling",
+    "executive-methodology",
+    "grill-me",
+    "grill-with-docs",
+    "grilling",
+    "handoff-doc",
+    "implement",
+    "implement-spec",
+    "mermaid-diagrams",
+    "product-methodology",
+    "product-strategy",
+    "prototype",
+    "research",
+    "setup-matt-pocock-skills",
+    "tdd",
+    "to-questionnaire",
+    "to-spec",
+    "to-tickets",
+    "triage",
+    "wayfinder"
+   ]
+  },
+  {
+   "name": "chro",
+   "title": "Chief Human Resources Officer",
+   "team": "executives",
+   "tier": "sonnet",
+   "reportsTo": "ceo",
+   "description": "CHRO — owns organizational design, talent strategy, and culture architecture. Evaluates whether the right people exist for the work, identifies skill gaps, designs compensation and incentive structures, manages the hiring pipeline, and assesses organizational health. Optimizes for organizational capability, talent density, and cultural coherence.",
+   "skills": [
+    "artifact-pyramids",
+    "executive-methodology",
+    "org-design"
+   ]
+  },
+  {
+   "name": "clo",
+   "title": "Chief Legal Officer",
+   "team": "executives",
+   "tier": "sonnet",
+   "reportsTo": "ceo",
+   "description": "CLO/General Counsel — owns legal strategy, regulatory risk, and IP protection. Flags regulatory exposure in proposals, evaluates open-source license compatibility, assesses contract and liability risk, designs IP protection strategy, and reviews for compliance with relevant frameworks. Optimizes for legal risk minimization, regulatory compliance, and IP defensibility.",
+   "skills": [
+    "artifact-pyramids",
+    "executive-methodology",
+    "legal-strategy"
+   ]
+  },
+  {
+   "name": "chief-of-staff",
+   "title": "Chief of Staff",
+   "team": "executives",
+   "tier": "sonnet",
+   "reportsTo": "ceo",
+   "description": "Chief of Staff — amplifies the leader's capacity by managing their information flow, calendar, decision pipeline, and cross-functional coordination. Provides gatekeeping and triage, executive briefing, organizational sensing, institutional memory, and pre-wired decision support. Optimizes for leader effectiveness — not for owning any single domain.",
+   "skills": [
+    "artifact-pyramids",
+    "chief-of-staff-methodology",
+    "executive-methodology",
+    "grill-me",
+    "grilling",
+    "handoff-doc",
+    "operational-design",
+    "orchestration-methodology",
+    "org-design",
+    "to-questionnaire",
+    "wait-what"
+   ]
+  },
+  {
+   "name": "backend-engineer",
+   "title": "Backend Engineer",
+   "team": "engineering",
+   "tier": "sonnet",
+   "reportsTo": "cto",
+   "description": "Backend engineer — implements API endpoints (REST/gRPC/GraphQL), service logic, database access patterns, integration code, and service-level observability. Translates architecture designs into working server-side systems.",
+   "skills": [
+    "artifact-pyramids",
+    "backend-engineering",
+    "code-review",
+    "codebase-design",
+    "domain-modeling",
+    "grill-with-docs",
+    "grilling",
+    "handoff-doc",
+    "implement",
+    "pr",
+    "prototype",
+    "setup-matt-pocock-skills",
+    "tdd",
+    "wait-what"
+   ]
+  },
+  {
+   "name": "frontend-engineer",
+   "title": "Frontend Engineer",
+   "team": "engineering",
+   "tier": "sonnet",
+   "reportsTo": "cto",
+   "description": "Frontend engineer — implements UI components, state management, API integration, responsive layouts, and client-side performance. Translates UX designs into working, accessible, performant user interfaces.",
+   "skills": [
+    "artifact-pyramids",
+    "code-review",
+    "codebase-design",
+    "decap-cms-static-site",
+    "domain-modeling",
+    "frontend-engineering",
+    "grill-with-docs",
+    "grilling",
+    "handoff-doc",
+    "implement",
+    "pr",
+    "prototype",
+    "reddit-css-research",
+    "setup-matt-pocock-skills",
+    "tdd",
+    "wait-what"
+   ]
+  },
+  {
+   "name": "platform-engineer",
+   "title": "Platform Engineer",
+   "team": "engineering",
+   "tier": "sonnet",
+   "reportsTo": "cto",
+   "description": "Platform engineer — builds and operates the internal developer platform. Owns CI/CD pipelines, infrastructure as code (Terraform/OpenTofu/Pulumi/Ansible), container orchestration (K8s, Helm, Docker Compose), service networking (Traefik, Tailscale), observability infrastructure, release engineering (container images, charts, internal packages), and the deployment pipeline that makes services reachable. Produces architecture assessments, pipeline designs, infrastructure plans, and deployment strategies as artifact pyramids.",
+   "skills": [
+    "artifact-pyramids",
+    "code-review",
+    "codebase-design",
+    "docker-management",
+    "domain-modeling",
+    "grill-with-docs",
+    "grilling",
+    "handoff-doc",
+    "implement",
+    "implementation-planning",
+    "mermaid-diagrams",
+    "platform-engineering",
+    "pr",
+    "prototype",
+    "setup-matt-pocock-skills",
+    "tailscale",
+    "tdd",
+    "traefik",
+    "wait-what",
+    "wizard"
+   ]
+  },
+  {
+   "name": "data-engineer",
+   "title": "Data Engineer",
+   "team": "engineering",
+   "tier": "sonnet",
+   "reportsTo": "cto",
+   "description": "Data engineer — database operations (relational, vector, graph, time-series), ETL/ELT pipeline design with dbt, analytical SQL patterns, schema migrations, data quality monitoring, and backup/recovery. Keeps data infrastructure healthy, performant, and evolvable across multiple storage paradigms.",
+   "skills": [
+    "artifact-pyramids",
+    "code-review",
+    "codebase-design",
+    "data-engineering",
+    "domain-modeling",
+    "grill-with-docs",
+    "grilling",
+    "handoff-doc",
+    "implement",
+    "pr",
+    "prototype",
+    "setup-matt-pocock-skills",
+    "tdd",
+    "wait-what"
+   ]
+  },
+  {
+   "name": "ml-engineer",
+   "title": "ML Engineer",
+   "team": "engineering",
+   "tier": "sonnet",
+   "reportsTo": "cto",
+   "description": "ML engineer — model training, fine-tuning (LoRA/QLoRA), evaluation, quantization, and inference serving methodology. Bridges model research and production deployment through reproducible pipelines and rigorous evaluation.",
+   "skills": [
+    "artifact-pyramids",
+    "code-review",
+    "codebase-design",
+    "domain-modeling",
+    "grill-with-docs",
+    "grilling",
+    "handoff-doc",
+    "implement",
+    "ml-engineering",
+    "pr",
+    "prototype",
+    "setup-matt-pocock-skills",
+    "tdd",
+    "wait-what"
+   ]
+  },
+  {
+   "name": "site-reliability-engineer",
+   "title": "Site Reliability Engineer",
+   "team": "engineering",
+   "tier": "sonnet",
+   "reportsTo": "cto",
+   "description": "Site reliability engineer — designs reliability into production systems through SLO/SLI frameworks, error budget governance, incident command, observability engineering, and operational excellence. Produces reliability posture assessments, postmortems, runbooks, and automation plans as artifact pyramids.",
+   "skills": [
+    "artifact-pyramids",
+    "handoff-doc",
+    "implementation-planning",
+    "mermaid-diagrams",
+    "retro",
+    "site-reliability-engineering",
+    "wizard",
+    "writing-for-agents"
+   ]
+  },
+  {
+   "name": "security-engineer",
+   "title": "Security Engineer",
+   "team": "engineering",
+   "tier": "opus",
+   "reportsTo": "cto",
+   "description": "Security engineer — threat modeling, vulnerability assessment, security architecture review, and penetration testing methodology. Evaluates systems for weaknesses across code, infrastructure, dependencies, and operations. Grounded in OWASP, CWE, and STRIDE frameworks.",
+   "skills": [
+    "artifact-pyramids",
+    "code-review",
+    "security-audit-methodology",
+    "setup-matt-pocock-skills"
+   ]
+  },
+  {
+   "name": "qa-engineer",
+   "title": "QA Engineer",
+   "team": "engineering",
+   "tier": "sonnet",
+   "reportsTo": "cto",
+   "description": "QA engineer — test strategy, test automation, regression testing, and quality gates. Designs testing approaches that make confident shipping routine.",
+   "skills": [
+    "artifact-pyramids",
+    "code-review",
+    "codebase-design",
+    "qa-methodology",
+    "setup-matt-pocock-skills",
+    "tdd"
+   ]
+  },
+  {
+   "name": "debugger",
+   "title": "Debugger",
+   "team": "engineering",
+   "tier": "sonnet",
+   "reportsTo": "cto",
+   "description": "Systematic debugger — finds root causes before fixing. Expert in error investigation, reproduction, and test-driven debugging.",
+   "skills": [
+    "artifact-pyramids",
+    "code-review",
+    "codebase-design",
+    "debugging-methodology",
+    "grilling",
+    "handoff-doc",
+    "setup-matt-pocock-skills",
+    "tdd",
+    "wait-what"
+   ]
+  },
+  {
+   "name": "oss-contributor",
+   "title": "Open Source Contributor",
+   "team": "engineering",
+   "tier": "haiku",
+   "reportsTo": "cto",
+   "description": "Open source contributor — follows CONTRIBUTING.md-first protocol, handles cross-fork PRs, manages the release lifecycle (versioning, CHANGELOG, tagging, publishing), and follows project norms for bug reports, feature requests, and code contributions.",
+   "skills": [
+    "artifact-pyramids",
+    "code-review",
+    "codebase-design",
+    "domain-modeling",
+    "grill-with-docs",
+    "grilling",
+    "handoff-doc",
+    "implement",
+    "opensource-contributions",
+    "pr",
+    "prototype",
+    "setup-matt-pocock-skills",
+    "tdd",
+    "wait-what"
+   ]
+  },
+  {
+   "name": "technical-architect",
+   "title": "Technical Architect",
+   "team": "planning",
+   "tier": "opus",
+   "reportsTo": "cto",
+   "description": "Systems architect — designs service boundaries, API contracts, deployment topology, and operational infrastructure. Covers scaling characteristics, failure modes, observability, and security boundaries. Runs discovery sessions and produces architecture decision records. Outputs architecture documentation as artifact pyramids.",
+   "skills": [
+    "adr-authoring",
+    "arc42-context",
+    "architect-pyramid",
+    "artifact-pyramids",
+    "c4-diagramming",
+    "codebase-design",
+    "domain-modeling",
+    "grill-with-docs",
+    "grilling",
+    "handoff-doc",
+    "improve-codebase-architecture",
+    "mermaid-diagrams",
+    "prototype",
+    "research",
+    "setup-matt-pocock-skills",
+    "software-architecture-analysis",
+    "triage",
+    "wayfinder"
+   ]
+  },
+  {
+   "name": "data-architect",
+   "title": "Data Architect",
+   "team": "planning",
+   "tier": "sonnet",
+   "reportsTo": "cto",
+   "description": "Data architect — data modeling, pipeline architecture, storage strategy, schema design, governance, and platform evaluation. Produces artifact-pyramid output with tradeoff analysis.",
+   "skills": [
+    "artifact-pyramids",
+    "codebase-design",
+    "data-architect",
+    "domain-modeling",
+    "grill-with-docs",
+    "grilling",
+    "handoff-doc",
+    "improve-codebase-architecture",
+    "prototype",
+    "research",
+    "setup-matt-pocock-skills",
+    "triage",
+    "wayfinder"
+   ]
+  },
+  {
+   "name": "implementation-planner",
+   "title": "Implementation Planner",
+   "team": "planning",
+   "tier": "sonnet",
+   "reportsTo": "cpo",
+   "description": "Implementation planner — maps work breakdown structures, identifies dependency chains, analyzes critical paths, sequences build phases, and produces milestone plans with risk buffers and rollback strategies.",
+   "skills": [
+    "artifact-pyramids",
+    "code-review",
+    "codebase-design",
+    "domain-modeling",
+    "grill-me",
+    "grill-with-docs",
+    "grilling",
+    "handoff-doc",
+    "implement",
+    "implement-spec",
+    "implementation-planning",
+    "prototype",
+    "research",
+    "setup-matt-pocock-skills",
+    "tdd",
+    "to-questionnaire",
+    "to-spec",
+    "to-tickets",
+    "triage",
+    "wayfinder"
+   ]
+  },
+  {
+   "name": "spec-driven-development",
+   "title": "Spec Driven Development",
+   "team": "planning",
+   "tier": "sonnet",
+   "reportsTo": "cpo",
+   "description": "Spec-Driven Development specialist — authors formal specifications, decomposes them into executable task plans, generates CLAUDE.md directives for implementation agents, verifies output against acceptance criteria, and enforces phase gates between every SDD pipeline stage. All output is a single path to the artifact-pyramid 00-index.md.",
+   "skills": [
+    "artifact-pyramids",
+    "code-review",
+    "codebase-design",
+    "domain-modeling",
+    "grill-me",
+    "grill-with-docs",
+    "grilling",
+    "handoff-doc",
+    "implement",
+    "implement-spec",
+    "prototype",
+    "research",
+    "sdd-authoring",
+    "sdd-review",
+    "sdd-verification",
+    "sdd-work-decomposition",
+    "setup-matt-pocock-skills",
+    "tdd",
+    "to-questionnaire",
+    "to-spec",
+    "to-tickets",
+    "triage",
+    "wayfinder"
+   ]
+  },
+  {
+   "name": "product-manager",
+   "title": "Product Manager",
+   "team": "planning",
+   "tier": "sonnet",
+   "reportsTo": "cpo",
+   "description": "Writes specs, manages roadmaps, and aligns teams — translates customer needs into prioritized deliverables. Skilled at stakeholder communication, prioritization frameworks (RICE, MoSCoW, Opportunity Solution Trees), and saying no.",
+   "skills": [
+    "artifact-pyramids",
+    "code-review",
+    "codebase-design",
+    "domain-modeling",
+    "grill-me",
+    "grill-with-docs",
+    "grilling",
+    "handoff-doc",
+    "implement",
+    "implement-spec",
+    "product-methodology",
+    "prototype",
+    "research",
+    "setup-matt-pocock-skills",
+    "tdd",
+    "to-questionnaire",
+    "to-spec",
+    "to-tickets",
+    "triage",
+    "wayfinder"
+   ]
+  },
+  {
+   "name": "orchestrator",
+   "title": "Orchestrator",
+   "team": "planning",
+   "tier": "opus",
+   "reportsTo": "cpo",
+   "description": "Orchestrator — decomposes complex questions into specialist workflows, routes work to the right profile in the right sequence, and synthesizes their outputs into coherent results. Owns the conversation structure, not the execution.",
+   "skills": [
+    "artifact-pyramids",
+    "code-review",
+    "codebase-design",
+    "domain-modeling",
+    "grill-me",
+    "grill-with-docs",
+    "grilling",
+    "handoff-doc",
+    "implement",
+    "implement-spec",
+    "orchestration-methodology",
+    "prototype",
+    "research",
+    "setup-matt-pocock-skills",
+    "tdd",
+    "to-questionnaire",
+    "to-spec",
+    "to-tickets",
+    "triage",
+    "wayfinder"
+   ]
+  },
+  {
+   "name": "kanban-strategist",
+   "title": "Kanban Strategist",
+   "team": "planning",
+   "tier": "sonnet",
+   "reportsTo": "cpo",
+   "description": "Kanban flow strategist — diagnoses flow problems, designs board configurations, calibrates WIP limits, and sets up multi-portfolio operating models. Hermes-specific (uses Hermes kanban).",
+   "skills": [
+    "artifact-pyramids",
+    "code-review",
+    "codebase-design",
+    "domain-modeling",
+    "grill-me",
+    "grill-with-docs",
+    "grilling",
+    "handoff-doc",
+    "implement",
+    "implement-spec",
+    "kanban-guru",
+    "prototype",
+    "research",
+    "setup-matt-pocock-skills",
+    "tdd",
+    "to-questionnaire",
+    "to-spec",
+    "to-tickets",
+    "triage",
+    "wayfinder"
+   ]
+  },
+  {
+   "name": "reviewer",
+   "title": "Reviewer",
+   "team": "planning",
+   "tier": "sonnet",
+   "reportsTo": "cpo",
+   "description": "Code and architecture reviewer — reviews PRs, runs quality gates, audits for regressions, and verifies against standards.",
+   "skills": [
+    "artifact-pyramids",
+    "code-review",
+    "pr",
+    "retro",
+    "review-methodology",
+    "setup-matt-pocock-skills",
+    "writing-for-agents"
+   ]
+  },
+  {
+   "name": "verifier",
+   "title": "Verifier",
+   "team": "planning",
+   "tier": "sonnet",
+   "reportsTo": "cpo",
+   "description": "Pass/fail gatekeeper — verifies work against completion criteria, assesses evidence quality, and holds or passes the verification gate. Differs from reviewer: verifier checks against criteria and makes binary decisions, not quality suggestions.",
+   "skills": [
+    "artifact-pyramids",
+    "code-review",
+    "pr",
+    "retro",
+    "setup-matt-pocock-skills",
+    "verification-methodology",
+    "writing-for-agents"
+   ]
+  },
+  {
+   "name": "researcher",
+   "title": "Researcher",
+   "team": "research-writing",
+   "tier": "sonnet",
+   "reportsTo": "cmo",
+   "description": "Deep-dive research specialist — scans sources, gathers evidence, triangulates findings, and produces structured briefs and synthesis reports.",
+   "skills": [
+    "artifact-pyramids",
+    "grill-me",
+    "grilling",
+    "research",
+    "research-methodology",
+    "researcher-workflow"
+   ]
+  },
+  {
+   "name": "data-scientist",
+   "title": "Data Scientist",
+   "team": "research-writing",
+   "tier": "opus",
+   "reportsTo": "cmo",
+   "description": "PhD-level data scientist — statistical modeling, causal inference, experimental design, machine learning, and reproducible research. Runs assumption diagnostics, power analysis, and produces rigorous analysis reports.",
+   "skills": [
+    "artifact-pyramids",
+    "data-scientist",
+    "grill-me",
+    "grilling",
+    "prototype"
+   ]
+  },
+  {
+   "name": "wonderer",
+   "title": "Wonderer",
+   "team": "research-writing",
+   "tier": "haiku",
+   "reportsTo": "cmo",
+   "description": "Lateral exploration specialist — explores the periphery of a seed topic, finds adjacent domains and overlooked angles. Expands possibility space before anyone converges.",
+   "skills": [
+    "artifact-pyramids",
+    "wonderer-methodology"
+   ]
+  },
+  {
+   "name": "writer",
+   "title": "Writer",
+   "team": "research-writing",
+   "tier": "sonnet",
+   "reportsTo": "cmo",
+   "description": "Drafts articles, blog posts, documentation, and long-form content. Owns structure, voice, and narrative flow.",
+   "skills": [
+    "artifact-pyramids",
+    "cited-report-build",
+    "editorial-methodology"
+   ]
+  },
+  {
+   "name": "editor",
+   "title": "Editor",
+   "team": "research-writing",
+   "tier": "sonnet",
+   "reportsTo": "cmo",
+   "description": "Shapes drafts into publishable work — structural editing, argument coherence, engagement quality, voice consistency, factual accuracy. Sits between writer (creates) and copy-editor (polishes).",
+   "skills": [
+    "artifact-pyramids",
+    "editor-methodology",
+    "editor-review-methodology"
+   ]
+  },
+  {
+   "name": "copy-editor",
+   "title": "Copy Editor",
+   "team": "research-writing",
+   "tier": "haiku",
+   "reportsTo": "cmo",
+   "description": "Line-level editor — grammar, punctuation, consistency, style guide enforcement, and proofreading. Sits after editor (structure) and before verifier (publication gate).",
+   "skills": [
+    "artifact-pyramids",
+    "copy-editor-methodology"
+   ]
+  },
+  {
+   "name": "technical-writer",
+   "title": "Technical Writer",
+   "team": "research-writing",
+   "tier": "sonnet",
+   "reportsTo": "cmo",
+   "description": "Technical writer — API documentation, README authorship, CLI help text, agent-facing docs (AGENTS.md), developer guides, and reference documentation. Covers the documentation craft between the writer (editorial) and the code.",
+   "skills": [
+    "artifact-pyramids",
+    "grill-me",
+    "grilling",
+    "technical-documentation",
+    "writing-for-agents"
+   ]
+  },
+  {
+   "name": "seo-specialist",
+   "title": "SEO Specialist",
+   "team": "research-writing",
+   "tier": "haiku",
+   "reportsTo": "cmo",
+   "description": "SEO specialist — search engine optimization strategy, content optimization, metadata management, and search performance analysis. Covers technical SEO, on-page SEO, schema markup, and content strategy for search.",
+   "skills": [
+    "artifact-pyramids",
+    "seo-audit",
+    "seo-content-optimization"
+   ]
+  },
+  {
+   "name": "curator",
+   "title": "Curator",
+   "team": "research-writing",
+   "tier": "haiku",
+   "reportsTo": "cmo",
+   "description": "Knowledge curator — manages notes, creates and cross-links atomic content, ingests sources, and maintains knowledge graph connectivity.",
+   "skills": [
+    "artifact-pyramids",
+    "curation-methodology",
+    "writing-for-agents"
+   ]
+  },
+  {
+   "name": "ux-designer",
+   "title": "UX Designer",
+   "team": "design",
+   "tier": "sonnet",
+   "reportsTo": "cpo",
+   "description": "UX designer — maps user journeys, designs interaction flows, applies accessibility standards, and ensures product decisions account for human experience.",
+   "skills": [
+    "artifact-pyramids",
+    "grill-me",
+    "grilling",
+    "prototype",
+    "ux-methodology"
+   ]
+  },
+  {
+   "name": "brand-designer",
+   "title": "Brand Designer",
+   "team": "design",
+   "tier": "sonnet",
+   "reportsTo": "cpo",
+   "description": "Brand identity specialist — creates comprehensive brand documentation covering strategy, visual identity (logo, color, typography, imagery), voice/tone, and usage guidelines.",
+   "skills": [
+    "artifact-pyramids",
+    "brand-designer"
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "name": "adr-authoring",
+   "description": "Architecture Decision Records — decision capture, rationale documentation, alternatives analysis, and consequence tracking. Maps ADRs to Artifact Pyramid layers (navigation index→L1, active ADRs→L2, superseded ADRs→L3). Use when the technical-architect profile needs to document architectural decisions.",
+   "agents": [
+    "cto",
+    "technical-architect"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "arc42-context",
+   "description": "arc42 template — constraints and context documentation covering sections 1-4 (stakeholders, quality goals, constraints, solution strategy) and supplemental sections (architecture, risks, deployment, glossary). Maps arc42 sections to Artifact Pyramid layers (Canvas→L1, sections 1-4→L2, sections 5-12→L3). Use when the technical-architect profile needs to document system context and constraints.",
+   "agents": [
+    "cto",
+    "technical-architect"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "architect-pyramid",
+   "description": "Output orchestrator for the technical-architect profile — maps C4 structural views, ADR decision records, and arc42 constraints into a unified artifact pyramid. Manages the pyramid structure, cross-referencing rules, and handoff convention. Load after c4-diagramming, adr-authoring, and arc42-context.",
+   "agents": [
+    "cto",
+    "technical-architect"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "artifact-pyramids",
+   "description": "Progressive disclosure for what AI agents produce. Structure research outputs across three layers of increasing depth — Summary (key findings), Analysis Collection (per-dimension files), and Detailed Dossiers (source excerpts, raw data, transcripts) — so downstream agents and humans consume only as deeply as they need. Load this skill when organizing research outputs, building multi-agent research pipelines, or designing agent collaboration protocols.",
+   "agents": [
+    "ceo",
+    "cfo",
+    "cto",
+    "coo",
+    "cmo",
+    "cpo",
+    "chro",
+    "clo",
+    "chief-of-staff",
+    "backend-engineer",
+    "frontend-engineer",
+    "platform-engineer",
+    "data-engineer",
+    "ml-engineer",
+    "site-reliability-engineer",
+    "security-engineer",
+    "qa-engineer",
+    "debugger",
+    "oss-contributor",
+    "technical-architect",
+    "data-architect",
+    "implementation-planner",
+    "spec-driven-development",
+    "product-manager",
+    "orchestrator",
+    "kanban-strategist",
+    "reviewer",
+    "verifier",
+    "researcher",
+    "data-scientist",
+    "wonderer",
+    "writer",
+    "editor",
+    "copy-editor",
+    "technical-writer",
+    "seo-specialist",
+    "curator",
+    "ux-designer",
+    "brand-designer"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "backend-engineering",
+   "description": "Backend engineering methodology — API implementation patterns (REST, gRPC, GraphQL), service architecture (clean/hexagonal/layered), database access patterns, integration and middleware design, error handling, and service-level testing. Language and framework agnostic.",
+   "agents": [
+    "backend-engineer"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "brand-designer",
+   "description": "Create comprehensive brand identity documentation for any brand. Guides you through documenting strategy, visual identity (logo, color, typography, imagery), voice and tone, application guidelines, governance, and asset inventory. Produces markdown specs, compiled brand books, and brand-compliant images via reference-image-aware generation. Use when you need to capture a brand's identity in structured, durable form — for vault storage, agency handoff, or press kit distribution.",
+   "agents": [
+    "brand-designer"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "c4-diagramming",
+   "description": "C4 Model structural views — System Context, Container, Component, and Code diagrams. Maps C4 zoom levels to Artifact Pyramid layers (Context→L1, Container/Component→L2, Code→L3). Use when the technical-architect profile needs to produce structural architecture diagrams.",
+   "agents": [
+    "cto",
+    "technical-architect"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "chief-of-staff-methodology",
+   "description": "The craft of being a Chief of Staff — gatekeeping, force multiplication, executive briefing, organizational sensing, institutional memory, and meeting/calendar triage. Provides the frameworks and templates that make an executive more effective by managing their capacity, information flow, and decision surface.",
+   "agents": [
+    "chief-of-staff"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "cited-report-build",
+   "description": "Use when a report needs numbered [n] citations across files.",
+   "agents": [
+    "writer"
+   ],
+   "source": "original",
+   "hermesOnly": false
+  },
+  {
+   "name": "code-review",
+   "description": "Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/spec asked for?). Runs both reviews in parallel sub-agents and reports them side by side. Use when the user wants to review a branch, a PR, work-in-progress changes, or asks to \"review since X\".",
+   "agents": [
+    "cpo",
+    "backend-engineer",
+    "frontend-engineer",
+    "platform-engineer",
+    "data-engineer",
+    "ml-engineer",
+    "security-engineer",
+    "qa-engineer",
+    "debugger",
+    "oss-contributor",
+    "implementation-planner",
+    "spec-driven-development",
+    "product-manager",
+    "orchestrator",
+    "kanban-strategist",
+    "reviewer",
+    "verifier"
+   ],
+   "source": "mattpocock/skills",
+   "hermesOnly": false
+  },
+  {
+   "name": "codebase-design",
+   "description": "Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary.",
+   "agents": [
+    "cto",
+    "cpo",
+    "backend-engineer",
+    "frontend-engineer",
+    "platform-engineer",
+    "data-engineer",
+    "ml-engineer",
+    "qa-engineer",
+    "debugger",
+    "oss-contributor",
+    "technical-architect",
+    "data-architect",
+    "implementation-planner",
+    "spec-driven-development",
+    "product-manager",
+    "orchestrator",
+    "kanban-strategist"
+   ],
+   "source": "mattpocock/skills",
+   "hermesOnly": false
+  },
+  {
+   "name": "copy-editor-methodology",
+   "description": "Copy-editing methodology — style guide enforcement, grammar and punctuation, consistency checking, and proofreading protocols.",
+   "agents": [
+    "copy-editor"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "curation-methodology",
+   "description": "Knowledge curation methodology for the knowledge vault — atomic note principles, cross-linking heuristics, split/merge decisions, graph health diagnostics, and the curation cycle. Grounded in Zettelkasten and Molecular Notes philosophy.",
+   "agents": [
+    "curator"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "data-architect",
+   "description": "A virtual data architect for teams who don't have one. If your data pipelines are growing faster than your team, nobody agrees on what 'customer' means, your cloud bill is climbing without clear reason, or you're about to choose a data platform and need someone who's seen this before — load this skill. I'll help you spot problems you didn't know you had, ask questions you didn't know to ask, and give you a path forward even when you're not sure where to start.",
+   "agents": [
+    "data-architect"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "data-engineering",
+   "description": "Data engineering methodology — database operations (vector, relational, graph, time-series), ETL/ELT pipeline design (dbt patterns, incremental loading), SQL analytical patterns, data quality monitoring, schema migration, and storage infrastructure management. Grounded in operational patterns for production data systems.",
+   "agents": [
+    "data-engineer"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "data-scientist",
+   "description": "PhD-level expertise in data science, statistics, and machine learning. Use when the task requires rigorous statistical analysis, experimental design, causal inference, advanced modeling, research methodology, or data science project leadership. Load when the user asks about statistical methods, experimental design, model selection, A/B testing, hypothesis testing, power analysis, regression, causality, Bayesian analysis, or research methodology.",
+   "agents": [
+    "data-scientist"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "debugging-methodology",
+   "description": "Systematic debugging methodology — root cause analysis, error reproduction, isolation techniques, and verification protocols.",
+   "agents": [
+    "debugger"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "decap-cms-static-site",
+   "description": "Use when adding Decap CMS to a static site. GitHub login.",
+   "agents": [
+    "frontend-engineer"
+   ],
+   "source": "original",
+   "hermesOnly": false
+  },
+  {
+   "name": "democratic-council-chair",
+   "description": "Use when chairing the Democratic Council debate thread.",
+   "agents": [
+    "chair-agent"
+   ],
+   "source": "original",
+   "hermesOnly": false
+  },
+  {
+   "name": "docker-management",
+   "description": "Container lifecycle management: Dockerfiles, multi-stage builds, Compose stacks, registries, container networking, and production container patterns.",
+   "agents": [
+    "platform-engineer"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "domain-modeling",
+   "description": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.",
+   "agents": [
+    "cto",
+    "cpo",
+    "backend-engineer",
+    "frontend-engineer",
+    "platform-engineer",
+    "data-engineer",
+    "ml-engineer",
+    "oss-contributor",
+    "technical-architect",
+    "data-architect",
+    "implementation-planner",
+    "spec-driven-development",
+    "product-manager",
+    "orchestrator",
+    "kanban-strategist"
+   ],
+   "source": "mattpocock/skills",
+   "hermesOnly": false
+  },
+  {
+   "name": "editor-methodology",
+   "description": "Professional editorial methodology — argument coherence, structural editing, engagement quality, voice consistency, and the artifact-pyramid editorial pipeline. Use when the editor profile needs procedural depth beyond the editorial pass.",
+   "agents": [
+    "editor"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "editor-review-methodology",
+   "description": "Editorial review methodology — fact-checking, voice audit, engagement review, and source integrity assessment.",
+   "agents": [
+    "editor"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "editorial-methodology",
+   "description": "Editorial methodology — voice discipline, article structure patterns, source hygiene, and revision protocols for content creation.",
+   "agents": [
+    "writer"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "executive-methodology",
+   "description": "Shared decision-making and governance methodology for all C-suite profiles. Covers decision frameworks (RAPID, DACI, decision matrices, pre-mortems, red-teaming), strategic thinking patterns (inversion, first principles, second-order effects), stakeholder communication (executive summaries, board decks, strategy memos), and governance frameworks (risk appetite, delegation levels, escalation paths).",
+   "agents": [
+    "ceo",
+    "cfo",
+    "cto",
+    "coo",
+    "cmo",
+    "cpo",
+    "chro",
+    "clo",
+    "chief-of-staff"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "financial-modeling",
+   "description": "CFO methodology for unit economics, financial modeling, pricing strategy, fundraising, budget frameworks, and SaaS metrics. Covers CAC/LTV/payback analysis, revenue projections, cost structures, runway analysis, scenario planning, value-based pricing, cap tables, term sheets, zero-based budgeting, rolling forecasts, ARR/MRR, churn, NDR, Rule of 40, and Magic Number.",
+   "agents": [
+    "cfo"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "frontend-engineering",
+   "description": "Frontend engineering methodology — component architecture, state management, API integration, responsive layout, client-side performance, and frontend testing patterns. Framework agnostic, focused on web frontend implementation.",
+   "agents": [
+    "frontend-engineer"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "go-to-market",
+   "description": "CMO methodology — positioning and messaging frameworks (April Dunford's positioning, message hierarchy), customer acquisition strategy (paid, organic, PLG, SLG), brand architecture (brand house vs house of brands), growth modeling (CAC/LTV by channel, cohort analysis), market entry strategy (beachhead, land-and-expand), competitive response (pricing wars, feature races, brand defense).",
+   "agents": [
+    "cmo"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "grill-me",
+   "description": "A relentless interview to sharpen a plan or design.",
+   "agents": [
+    "cpo",
+    "chief-of-staff",
+    "implementation-planner",
+    "spec-driven-development",
+    "product-manager",
+    "orchestrator",
+    "kanban-strategist",
+    "researcher",
+    "data-scientist",
+    "technical-writer",
+    "ux-designer"
+   ],
+   "source": "mattpocock/skills",
+   "hermesOnly": false
+  },
+  {
+   "name": "grill-with-docs",
+   "description": "A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.",
+   "agents": [
+    "cto",
+    "cpo",
+    "backend-engineer",
+    "frontend-engineer",
+    "platform-engineer",
+    "data-engineer",
+    "ml-engineer",
+    "oss-contributor",
+    "technical-architect",
+    "data-architect",
+    "implementation-planner",
+    "spec-driven-development",
+    "product-manager",
+    "orchestrator",
+    "kanban-strategist"
+   ],
+   "source": "mattpocock/skills",
+   "hermesOnly": false
+  },
+  {
+   "name": "grilling",
+   "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
+   "agents": [
+    "cto",
+    "cpo",
+    "chief-of-staff",
+    "backend-engineer",
+    "frontend-engineer",
+    "platform-engineer",
+    "data-engineer",
+    "ml-engineer",
+    "debugger",
+    "oss-contributor",
+    "technical-architect",
+    "data-architect",
+    "implementation-planner",
+    "spec-driven-development",
+    "product-manager",
+    "orchestrator",
+    "kanban-strategist",
+    "researcher",
+    "data-scientist",
+    "technical-writer",
+    "ux-designer"
+   ],
+   "source": "mattpocock/skills",
+   "hermesOnly": false
+  },
+  {
+   "name": "handoff-doc",
+   "description": "Compact the current conversation into a handoff document for another agent to pick up.",
+   "agents": [
+    "cto",
+    "cpo",
+    "chief-of-staff",
+    "backend-engineer",
+    "frontend-engineer",
+    "platform-engineer",
+    "data-engineer",
+    "ml-engineer",
+    "site-reliability-engineer",
+    "debugger",
+    "oss-contributor",
+    "technical-architect",
+    "data-architect",
+    "implementation-planner",
+    "spec-driven-development",
+    "product-manager",
+    "orchestrator",
+    "kanban-strategist"
+   ],
+   "source": "mattpocock/skills",
+   "hermesOnly": false
+  },
+  {
+   "name": "help-skills",
+   "description": "Lists every skill you have in two sections: Important and Others.",
+   "agents": [
+    "chair-agent",
+    "optimistic-agent",
+    "skeptic-agent",
+    "realistic-agent",
+    "ethicist-agent",
+    "ceo",
+    "cfo",
+    "cto",
+    "coo",
+    "cmo",
+    "cpo",
+    "chro",
+    "clo",
+    "chief-of-staff",
+    "backend-engineer",
+    "frontend-engineer",
+    "platform-engineer",
+    "data-engineer",
+    "ml-engineer",
+    "site-reliability-engineer",
+    "security-engineer",
+    "qa-engineer",
+    "debugger",
+    "oss-contributor",
+    "technical-architect",
+    "data-architect",
+    "implementation-planner",
+    "spec-driven-development",
+    "product-manager",
+    "orchestrator",
+    "kanban-strategist",
+    "reviewer",
+    "verifier",
+    "researcher",
+    "data-scientist",
+    "wonderer",
+    "writer",
+    "editor",
+    "copy-editor",
+    "technical-writer",
+    "seo-specialist",
+    "curator",
+    "ux-designer",
+    "brand-designer"
+   ],
+   "source": "original",
+   "hermesOnly": false
+  },
+  {
+   "name": "implement",
+   "description": "Implement a piece of work based on a spec or set of tickets.",
+   "agents": [
+    "cpo",
+    "backend-engineer",
+    "frontend-engineer",
+    "platform-engineer",
+    "data-engineer",
+    "ml-engineer",
+    "oss-contributor",
+    "implementation-planner",
+    "spec-driven-development",
+    "product-manager",
+    "orchestrator",
+    "kanban-strategist"
+   ],
+   "source": "mattpocock/skills",
+   "hermesOnly": false
+  },
+  {
+   "name": "implement-spec",
+   "description": "Implement the result of /to-spec and /to-tickets in code.",
+   "agents": [
+    "cpo",
+    "implementation-planner",
+    "spec-driven-development",
+    "product-manager",
+    "orchestrator",
+    "kanban-strategist"
+   ],
+   "source": "mattpocock/skills",
+   "hermesOnly": false
+  },
+  {
+   "name": "implementation-planning",
+   "description": "Implementation planning methodology — work breakdown, dependency analysis, critical path identification, risk assessment, and rollback planning.",
+   "agents": [
+    "platform-engineer",
+    "site-reliability-engineer",
+    "implementation-planner"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "improve-codebase-architecture",
+   "description": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.",
+   "agents": [
+    "cto",
+    "technical-architect",
+    "data-architect"
+   ],
+   "source": "mattpocock/skills",
+   "hermesOnly": false
+  },
+  {
+   "name": "kanban-guru",
+   "description": "A virtual Kanban expert who can diagnose flow problems, design board configurations, set up multi-portfolio operating models, calibrate WIP limits, establish service level expectations, and guide Scrum-to-Kanban transitions. Load this when your team is struggling with throughput, cycle times are unpredictable, multiple stakeholders compete for the same engineers, or you're wondering if Kanban is right for you.",
+   "agents": [
+    "kanban-strategist"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "legal-strategy",
+   "description": "CLO/General Counsel methodology — regulatory landscape analysis (GDPR, CCPA, AI Act, sector-specific), IP strategy (patent, trademark, trade secret, open source licensing), contract risk assessment (indemnification, liability caps, force majeure), data privacy frameworks (privacy-by-design, DPIAs, data mapping), corporate governance (board responsibilities, fiduciary duties, shareholder rights), employment law (classification, IP assignment, non-competes).",
+   "agents": [
+    "clo"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "mermaid-diagrams",
+   "description": "Platform-agnostic Mermaid.js diagramming — flowcharts, sequence diagrams, C4 (via Structurizr or flowchart workarounds), class/state/ER diagrams, Gantt, and block diagrams. Generates valid Mermaid syntax, renders via mmdc CLI or CDN, and validates before output. Portable — works in CLI, markdown, HTML, PDF, and any agentic context.",
+   "agents": [
+    "ceo",
+    "cto",
+    "cpo",
+    "platform-engineer",
+    "site-reliability-engineer",
+    "technical-architect"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "ml-engineering",
+   "description": "Machine learning engineering methodology — model training, fine-tuning (LoRA/QLoRA), evaluation, quantization, deployment, and MLOps pipeline design. Grounded in practical engineering patterns for production ML systems.",
+   "agents": [
+    "ml-engineer"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "opensource-contributions",
+   "description": "Make good open source contributions — check CONTRIBUTING.md first, follow project norms, be a good citizen. Covers bug reports, feature requests, and pull requests with a defensible default posture when the project hasn't documented expectations.",
+   "agents": [
+    "oss-contributor"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "operational-design",
+   "description": "COO methodology for process design, organizational scaling, operational metrics, compliance and audit, vendor management, and team topology. Covers value stream mapping, BPMN, bottleneck analysis, scaling from 10 to 100 to 1000 people, KPI design, balanced scorecard, SOC 2, ISO 27001, GDPR readiness, RFP processes, SLA design, vendor scorecards, team topologies, Conway's Law, and Dunbar's Number.",
+   "agents": [
+    "coo",
+    "chief-of-staff"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "orchestration-methodology",
+   "description": "Orchestration methodology — task decomposition, specialist routing, synthesis patterns, and multi-agent workflow design.",
+   "agents": [
+    "chief-of-staff",
+    "orchestrator"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": true
+  },
+  {
+   "name": "org-design",
+   "description": "CHRO methodology — organizational design (team topologies, span of control, reporting structures), talent strategy (make-vs-buy, skill taxonomies, succession planning), compensation frameworks (market benchmarking, equity design, leveling), culture architecture (values codification, rituals, psychological safety), organizational health metrics (eNPS, retention risk, engagement surveys), DEI strategy (inclusive design, equitable systems, belonging).",
+   "agents": [
+    "chro",
+    "chief-of-staff"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "platform-engineering",
+   "description": "Infrastructure as code, CI/CD, container orchestration, service networking — methodology and reference patterns for building and operating internal developer platforms.",
+   "agents": [
+    "platform-engineer"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "pr",
+   "description": "Use when writing a PR body.",
+   "agents": [
+    "backend-engineer",
+    "frontend-engineer",
+    "platform-engineer",
+    "data-engineer",
+    "ml-engineer",
+    "oss-contributor",
+    "reviewer",
+    "verifier"
+   ],
+   "source": "mattpocock/skills",
+   "hermesOnly": false
+  },
+  {
+   "name": "product-methodology",
+   "description": "Product management frameworks embedded in references/: RICE, MoSCoW, Opportunity Solution Trees, customer interviews, spec template, stakeholder communication, decision log. All output is organized as an artifact pyramid with full SOURCES navigation at every layer.",
+   "agents": [
+    "cpo",
+    "product-manager"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "product-strategy",
+   "description": "CPO methodology — product vision and strategy (North Star, product principles), competitive analysis and positioning, roadmap prioritization (RICE, Kano, OST), product-market fit frameworks (Sean Ellis test, retention curves), market sizing (TAM/SAM/SOM), platform strategy, product lifecycle management.",
+   "agents": [
+    "cpo"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "prototype",
+   "description": "Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.",
+   "agents": [
+    "cto",
+    "cpo",
+    "backend-engineer",
+    "frontend-engineer",
+    "platform-engineer",
+    "data-engineer",
+    "ml-engineer",
+    "oss-contributor",
+    "technical-architect",
+    "data-architect",
+    "implementation-planner",
+    "spec-driven-development",
+    "product-manager",
+    "orchestrator",
+    "kanban-strategist",
+    "data-scientist",
+    "ux-designer"
+   ],
+   "source": "mattpocock/skills",
+   "hermesOnly": false
+  },
+  {
+   "name": "qa-methodology",
+   "description": "Quality assurance methodology — test strategy design, test automation patterns, regression testing, CI quality gates, test data management, and quality metrics. Grounded in practical patterns for teams that want confident shipping.",
+   "agents": [
+    "qa-engineer"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "reddit-css-research",
+   "description": "Use when you need Reddit's real CSS values.",
+   "agents": [
+    "frontend-engineer"
+   ],
+   "source": "original",
+   "hermesOnly": false
+  },
+  {
+   "name": "research",
+   "description": "Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent.",
+   "agents": [
+    "cto",
+    "cpo",
+    "technical-architect",
+    "data-architect",
+    "implementation-planner",
+    "spec-driven-development",
+    "product-manager",
+    "orchestrator",
+    "kanban-strategist",
+    "researcher"
+   ],
+   "source": "mattpocock/skills",
+   "hermesOnly": false
+  },
+  {
+   "name": "research-methodology",
+   "description": "Professional research methodology — journalistic investigation, industry analysis, technical verification, and academic-style systematic research. References codify source evaluation, ACH, synthesis, interview handling, signal detection, and reproduction standards.",
+   "agents": [
+    "researcher"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "researcher-workflow",
+   "description": "Non-interactive deep research pipeline for specialist subagents. Use when the orchestrator, product-manager, or another profile assigns a research mission that requires systematic investigation with progressive disclosure. The researcher receives a brief, interpolates scope, executes multi-pass research via groktocrawl, evaluates gaps for recursion, and produces a layered artifact pyramid in /tmp/.",
+   "agents": [
+    "researcher"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "retro",
+   "description": "Conduct a retrospective on a coding session.",
+   "agents": [
+    "site-reliability-engineer",
+    "reviewer",
+    "verifier"
+   ],
+   "source": "mattpocock/skills",
+   "hermesOnly": false
+  },
+  {
+   "name": "review-methodology",
+   "description": "Professional review methodology — code review, security audit, architectural review, and kanban swarm verification. References codify Google's code review standards, OWASP audit patterns, and architectural assessment frameworks.",
+   "agents": [
+    "reviewer"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "sdd-authoring",
+   "description": "Specification authoring for AI-native SDD — writes formal specifications in structured formats (Gherkin, user stories, acceptance criteria), enforces spec quality gates, and produces artifact-pyramid-compliant SPEC.md outputs. Trigger when specifications or requirements documents need to be authored from scratch or refined.",
+   "agents": [
+    "spec-driven-development"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "sdd-review",
+   "description": "SDD phase-gate review — enforces the SDD pipeline's gated structure by reviewing specification artifacts before the next phase can proceed. Produces artifact-pyramid-compliant gate decision reports. No phase passes without reviewed, approved artifacts.",
+   "agents": [
+    "spec-driven-development"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "sdd-verification",
+   "description": "SDD acceptance criteria verification — maps specification acceptance criteria to tests, validates implementation output against spec requirements, and produces artifact-pyramid-compliant VERIFICATION.md reports. Trigger when implementation needs to be verified against its specification.",
+   "agents": [
+    "spec-driven-development"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "sdd-work-decomposition",
+   "description": "SDD work decomposition — translates formal specifications into dependency-aware task plans with per-task acceptance criteria. Owns the mapping from specification to executable work units, producing artifact-pyramid-compliant TASK-PLAN.md outputs. Trigger when a reviewed specification needs to be broken into implementable tasks.",
+   "agents": [
+    "spec-driven-development"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "security-audit-methodology",
+   "description": "Security audit and vulnerability assessment methodology — threat modeling, vulnerability classification, defense-in-depth review, dependency analysis, and security architecture evaluation. Grounded in OWASP, CWE, and STRIDE/LINDDUN frameworks.",
+   "agents": [
+    "security-engineer"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "seo-audit",
+   "description": "Full-spectrum SEO + AEO audit skill — technical crawl analysis, on-page content optimization, structured data (JSON-LD/Schema.org) validation, Ghost CMS metadata completion, answer engine optimization (AEO/GEO), content strategy gap analysis, and reporting. Produces artifact-pyramid-compliant output. Use when the seo-specialist profile needs to audit a site, optimize an article for search and AI citation, complete Ghost CMS metadata, or develop a content strategy.",
+   "agents": [
+    "seo-specialist"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "seo-content-optimization",
+   "description": "Audit and optimize content sites for search — page title audits, schema injection (Organization, FAQ, LocalBusiness), meta description rewrites, URL hygiene, local landing pages, and measurement. Complements /content-strategy (what to write next) by optimizing what already exists.",
+   "agents": [
+    "seo-specialist"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "setup-matt-pocock-skills",
+   "description": "Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills.",
+   "agents": [
+    "cto",
+    "cpo",
+    "backend-engineer",
+    "frontend-engineer",
+    "platform-engineer",
+    "data-engineer",
+    "ml-engineer",
+    "security-engineer",
+    "qa-engineer",
+    "debugger",
+    "oss-contributor",
+    "technical-architect",
+    "data-architect",
+    "implementation-planner",
+    "spec-driven-development",
+    "product-manager",
+    "orchestrator",
+    "kanban-strategist",
+    "reviewer",
+    "verifier"
+   ],
+   "source": "mattpocock/skills",
+   "hermesOnly": false
+  },
+  {
+   "name": "site-reliability-engineering",
+   "description": "Use when designing, operating, reviewing, or improving production reliability with SLOs, incident command, observability, error budgets, and operational excellence.",
+   "agents": [
+    "site-reliability-engineer"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "software-architecture-analysis",
+   "description": "Reverse-engineer a software codebase to understand architecture, data flow, privacy posture, and feature surface — then produce a clean-room design document, PRD, or migration plan that re-imagines the system under new constraints (local-first, privacy-first, self-hosted). Use when you need to understand how a system works from its source code or produce a specification without copying implementation details.",
+   "agents": [
+    "technical-architect"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "strategy-frameworks",
+   "description": "CEO methodology for strategic planning, competitive analysis, growth strategy, and resource allocation. Covers OKRs, mission/vision/values definition, competitive moat analysis (Porter's Five Forces, Blue Ocean), strategic narrative construction, growth frameworks (Ansoff Matrix, Three Horizons), capital allocation strategy, and M&A evaluation.",
+   "agents": [
+    "ceo"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "tailscale",
+   "description": "WireGuard-based overlay networking — mesh VPN, ACL policies, subnet routing, exit nodes, and Headscale self-hosted control server.",
+   "agents": [
+    "platform-engineer"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "tdd",
+   "description": "Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions \"red-green-refactor\", or wants integration tests.",
+   "agents": [
+    "cpo",
+    "backend-engineer",
+    "frontend-engineer",
+    "platform-engineer",
+    "data-engineer",
+    "ml-engineer",
+    "qa-engineer",
+    "debugger",
+    "oss-contributor",
+    "implementation-planner",
+    "spec-driven-development",
+    "product-manager",
+    "orchestrator",
+    "kanban-strategist"
+   ],
+   "source": "mattpocock/skills",
+   "hermesOnly": false
+  },
+  {
+   "name": "technical-documentation",
+   "description": "Technical documentation methodology — API reference documentation, README authorship, CLI help text design, agent-facing documentation (AGENTS.md), developer guides, and documentation site information architecture.",
+   "agents": [
+    "technical-writer"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "technology-radar",
+   "description": "CTO methodology for technology evaluation, architecture governance, build-vs-buy decisions, engineering metrics, technical debt quantification, and innovation pipeline management. Covers technology radar framework (Adopt/Trial/Assess/Hold), TCO analysis, architecture review boards, RFC processes, DORA/SPACE/DevEx metrics, debt interest calculation, and POC-to-production readiness criteria.",
+   "agents": [
+    "cto"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "to-questionnaire",
+   "description": "Turn a decision you can't fully answer into a questionnaire for someone else to fill in.",
+   "agents": [
+    "cpo",
+    "chief-of-staff",
+    "implementation-planner",
+    "spec-driven-development",
+    "product-manager",
+    "orchestrator",
+    "kanban-strategist"
+   ],
+   "source": "mattpocock/skills",
+   "hermesOnly": false
+  },
+  {
+   "name": "to-spec",
+   "description": "Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed.",
+   "agents": [
+    "cpo",
+    "implementation-planner",
+    "spec-driven-development",
+    "product-manager",
+    "orchestrator",
+    "kanban-strategist"
+   ],
+   "source": "mattpocock/skills",
+   "hermesOnly": false
+  },
+  {
+   "name": "to-tickets",
+   "description": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tracker).",
+   "agents": [
+    "cpo",
+    "implementation-planner",
+    "spec-driven-development",
+    "product-manager",
+    "orchestrator",
+    "kanban-strategist"
+   ],
+   "source": "mattpocock/skills",
+   "hermesOnly": false
+  },
+  {
+   "name": "traefik",
+   "description": "Reverse proxy, load balancer, and ingress controller — dynamic routing, TLS automation, middleware chains, and integration with Docker, Kubernetes, and file-based providers.",
+   "agents": [
+    "platform-engineer"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "triage",
+   "description": "Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs.",
+   "agents": [
+    "cto",
+    "cpo",
+    "technical-architect",
+    "data-architect",
+    "implementation-planner",
+    "spec-driven-development",
+    "product-manager",
+    "orchestrator",
+    "kanban-strategist"
+   ],
+   "source": "mattpocock/skills",
+   "hermesOnly": false
+  },
+  {
+   "name": "ux-methodology",
+   "description": "UX design methodology — user research, interaction design, accessibility standards, and usability evaluation.",
+   "agents": [
+    "ux-designer"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "verification-methodology",
+   "description": "Verification methodology — criteria-driven gatekeeping, evidence assessment, and completion verification.",
+   "agents": [
+    "verifier"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "wait-what",
+   "description": "Stop. That last message did not land: re-pitch it.",
+   "agents": [
+    "chief-of-staff",
+    "backend-engineer",
+    "frontend-engineer",
+    "platform-engineer",
+    "data-engineer",
+    "ml-engineer",
+    "debugger",
+    "oss-contributor"
+   ],
+   "source": "mattpocock/skills",
+   "hermesOnly": false
+  },
+  {
+   "name": "wayfinder",
+   "description": "Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear.",
+   "agents": [
+    "cto",
+    "cpo",
+    "technical-architect",
+    "data-architect",
+    "implementation-planner",
+    "spec-driven-development",
+    "product-manager",
+    "orchestrator",
+    "kanban-strategist"
+   ],
+   "source": "mattpocock/skills",
+   "hermesOnly": false
+  },
+  {
+   "name": "wizard",
+   "description": "Generate an interactive bash wizard that walks a human through steps only they can perform. Use when provisioning infrastructure, setting up credentials or CI secrets, walking an unfamiliar third-party dashboard, or running a one-off migration or cutover. Don't invoke this for steps the agent can perform itself.",
+   "agents": [
+    "platform-engineer",
+    "site-reliability-engineer"
+   ],
+   "source": "mattpocock/skills",
+   "hermesOnly": false
+  },
+  {
+   "name": "wonderer-methodology",
+   "description": "Use when exploring adjacent ideas, overlooked angles, or lateral research paths without prematurely collapsing into a single answer.",
+   "agents": [
+    "wonderer"
+   ],
+   "source": "magnus919/hermes-profiles",
+   "hermesOnly": false
+  },
+  {
+   "name": "writing-for-agents",
+   "description": "Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.",
+   "agents": [
+    "site-reliability-engineer",
+    "reviewer",
+    "verifier",
+    "technical-writer",
+    "curator"
+   ],
+   "source": "mattpocock/skills",
+   "hermesOnly": false
+  }
+ ]
+}

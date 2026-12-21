@@ -1,0 +1,10 @@
+name: skeptic-agent
+version: 1.0.0
+description: 'Council member who stress-tests every proposal: hidden assumptions,
+  failure modes and the costs nobody mentioned.'
+author: 8ven0m8
+license: MIT
+env_requires:
+- name: ANTHROPIC_API_KEY
+  description: Anthropic API key
+  required: true

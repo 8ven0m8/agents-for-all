@@ -1,0 +1,10 @@
+{
+  "name": "company-agents-data-architect",
+  "version": "1.0.0",
+  "description": "Data architect \u2014 data modeling, pipeline architecture, storage strategy, schema design, governance, and platform evaluation. Produces artifact-pyramid output with tradeoff analysis.",
+  "license": "MIT",
+  "type": "module",
+  "openclaw": {
+    "template": "CLAW.md"
+  }
+}

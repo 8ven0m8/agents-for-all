@@ -1,0 +1,11 @@
+name: wonderer
+version: 1.0.0
+description: "Lateral exploration specialist \u2014 explores the periphery of a seed\
+  \ topic, finds adjacent domains and overlooked angles. Expands possibility space\
+  \ before anyone converges."
+author: 8ven0m8
+license: MIT
+env_requires:
+- name: ANTHROPIC_API_KEY
+  description: Anthropic API key
+  required: true

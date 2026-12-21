@@ -1,0 +1,10 @@
+{
+  "name": "company-agents-brand-designer",
+  "version": "1.0.0",
+  "description": "Brand identity specialist \u2014 creates comprehensive brand documentation covering strategy, visual identity (logo, color, typography, imagery), voice/tone, and usage guidelines.",
+  "license": "MIT",
+  "type": "module",
+  "openclaw": {
+    "template": "CLAW.md"
+  }
+}

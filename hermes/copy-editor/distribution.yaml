@@ -1,0 +1,11 @@
+name: copy-editor
+version: 1.0.0
+description: "Line-level editor \u2014 grammar, punctuation, consistency, style guide\
+  \ enforcement, and proofreading. Sits after editor (structure) and before verifier\
+  \ (publication gate)."
+author: 8ven0m8
+license: MIT
+env_requires:
+- name: ANTHROPIC_API_KEY
+  description: Anthropic API key
+  required: true

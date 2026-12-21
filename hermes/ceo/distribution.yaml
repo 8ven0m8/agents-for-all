@@ -1,0 +1,12 @@
+name: ceo
+version: 1.0.0
+description: "CEO \u2014 translates vision into strategy. Receives high-level objectives,\
+  \ decomposes them into domain-specific mandates for CTO/CFO/COO, and makes final\
+  \ calls on strategic trade-offs. Optimizes for long-term value creation, strategic\
+  \ coherence, and competitive positioning."
+author: 8ven0m8
+license: MIT
+env_requires:
+- name: ANTHROPIC_API_KEY
+  description: Anthropic API key
+  required: true

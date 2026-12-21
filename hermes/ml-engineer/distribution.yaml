@@ -1,0 +1,11 @@
+name: ml-engineer
+version: 1.0.0
+description: "ML engineer \u2014 model training, fine-tuning (LoRA/QLoRA), evaluation,\
+  \ quantization, and inference serving methodology. Bridges model research and production\
+  \ deployment through reproducible pipelines and rigorous evaluation."
+author: 8ven0m8
+license: MIT
+env_requires:
+- name: ANTHROPIC_API_KEY
+  description: Anthropic API key
+  required: true

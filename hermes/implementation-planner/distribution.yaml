@@ -1,0 +1,11 @@
+name: implementation-planner
+version: 1.0.0
+description: "Implementation planner \u2014 maps work breakdown structures, identifies\
+  \ dependency chains, analyzes critical paths, sequences build phases, and produces\
+  \ milestone plans with risk buffers and rollback strategies."
+author: 8ven0m8
+license: MIT
+env_requires:
+- name: ANTHROPIC_API_KEY
+  description: Anthropic API key
+  required: true

@@ -1,0 +1,13 @@
+name: cpo
+version: 1.0.0
+description: "CPO \u2014 owns product strategy and market fit. Defines what to build\
+  \ and why, prioritizes features against strategic goals, evaluates competitive landscape,\
+  \ and translates user needs into product requirements. Complements the product-manager\
+  \ profile at the strategic level. Optimizes for user value delivery, market differentiation,\
+  \ and product-market fit."
+author: 8ven0m8
+license: MIT
+env_requires:
+- name: ANTHROPIC_API_KEY
+  description: Anthropic API key
+  required: true

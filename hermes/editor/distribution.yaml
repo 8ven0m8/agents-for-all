@@ -1,0 +1,11 @@
+name: editor
+version: 1.0.0
+description: "Shapes drafts into publishable work \u2014 structural editing, argument\
+  \ coherence, engagement quality, voice consistency, factual accuracy. Sits between\
+  \ writer (creates) and copy-editor (polishes)."
+author: 8ven0m8
+license: MIT
+env_requires:
+- name: ANTHROPIC_API_KEY
+  description: Anthropic API key
+  required: true

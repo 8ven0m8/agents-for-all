@@ -1,0 +1,12 @@
+name: security-engineer
+version: 1.0.0
+description: "Security engineer \u2014 threat modeling, vulnerability assessment,\
+  \ security architecture review, and penetration testing methodology. Evaluates systems\
+  \ for weaknesses across code, infrastructure, dependencies, and operations. Grounded\
+  \ in OWASP, CWE, and STRIDE frameworks."
+author: 8ven0m8
+license: MIT
+env_requires:
+- name: ANTHROPIC_API_KEY
+  description: Anthropic API key
+  required: true

@@ -1,0 +1,9 @@
+# Minimal config. Add your own settings with: hermes -p <agent> config set KEY VALUE
+model:
+  default: claude-haiku-5-5
+  provider: anthropic
+quick_commands:
+  help-skills:
+    type: exec
+    command: python3 "$HERMES_HOME/scripts/help-skills.py"
+    description: List my skill commands (Important / Others)

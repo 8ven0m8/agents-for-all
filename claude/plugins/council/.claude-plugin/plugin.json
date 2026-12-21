@@ -1,0 +1,17 @@
+{
+  "name": "council",
+  "version": "1.0.0",
+  "description": "A five-member Democratic Council: a chair plus optimist, skeptic, realist and ethicist who debate and vote.",
+  "author": {
+    "name": "8ven0m8",
+    "url": "https://github.com/8ven0m8/agents-for-all"
+  },
+  "homepage": "https://agents.pranjalsapkota.com.np",
+  "repository": "https://github.com/8ven0m8/agents-for-all",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "skills",
+    "council"
+  ]
+}

@@ -1,0 +1,11 @@
+name: brand-designer
+version: 1.0.0
+description: "Brand identity specialist \u2014 creates comprehensive brand documentation\
+  \ covering strategy, visual identity (logo, color, typography, imagery), voice/tone,\
+  \ and usage guidelines."
+author: 8ven0m8
+license: MIT
+env_requires:
+- name: ANTHROPIC_API_KEY
+  description: Anthropic API key
+  required: true

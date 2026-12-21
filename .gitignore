@@ -1,0 +1,4 @@
+tools/privacy-report.txt
+__pycache__/
+*.pyc
+.env

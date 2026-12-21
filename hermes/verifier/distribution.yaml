@@ -1,0 +1,12 @@
+name: verifier
+version: 1.0.0
+description: "Pass/fail gatekeeper \u2014 verifies work against completion criteria,\
+  \ assesses evidence quality, and holds or passes the verification gate. Differs\
+  \ from reviewer: verifier checks against criteria and makes binary decisions, not\
+  \ quality suggestions."
+author: 8ven0m8
+license: MIT
+env_requires:
+- name: ANTHROPIC_API_KEY
+  description: Anthropic API key
+  required: true
