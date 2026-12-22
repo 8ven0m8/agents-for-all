@@ -1,6 +1,6 @@
 {
   "name": "agents-for-all-spec-driven-development",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "Spec-Driven Development specialist \u2014 authors formal specifications, decomposes them into executable task plans, generates CLAUDE.md directives for implementation agents, verifies output against acceptance criteria, and enforces phase gates between every SDD pipeline stage. All output is a single path to the artifact-pyramid 00-index.md.",
   "license": "MIT",
   "type": "module",

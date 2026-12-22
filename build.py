@@ -370,6 +370,7 @@ def build_claude(infos_by):
         p = root / "plugins" / team
         (p / ".claude-plugin").mkdir(parents=True)
         (p / ".claude-plugin" / "plugin.json").write_text(json.dumps(plugin_json(team, TEAM_BLURB[team]), indent=2) + "\n")
+        shutil.copy2(REPO / "tools" / "plugin-icon.png", p / ".claude-plugin" / "icon.png")  # directory listing icon
         (p / "agents").mkdir()
         for a in members:
             info = infos_by[a]
@@ -383,6 +384,7 @@ def build_claude(infos_by):
     hp = root / "plugins" / "help-skills"
     (hp / ".claude-plugin").mkdir(parents=True)
     (hp / ".claude-plugin" / "plugin.json").write_text(json.dumps(plugin_json("help-skills", "The /help-skills command: lists your skills as Important and Others."), indent=2) + "\n")
+    shutil.copy2(REPO / "tools" / "plugin-icon.png", hp / ".claude-plugin" / "icon.png")
     write_help_skill(hp / "skills")
     plugins.append({"name": "help-skills", "source": "./claude/plugins/help-skills", "version": VERSION,
                     "description": "The /help-skills command: lists your skills as Important and Others.", "category": "productivity"})

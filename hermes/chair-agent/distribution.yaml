@@ -1,5 +1,5 @@
 name: chair-agent
-version: 1.2.1
+version: 1.2.2
 description: 'Runs the Democratic Council: frames the motion, moderates four debate
   rounds, tallies the vote and writes the verdict. Never argues a side.'
 author: 8ven0m8

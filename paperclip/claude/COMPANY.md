@@ -4,7 +4,7 @@ description: 'A ready-made AI company: executives, engineers, planners, research
   writers and designers, plus an advisory council.'
 slug: agents-for-all-claude
 schema: agentcompanies/v1
-version: 1.2.1
+version: 1.2.2
 license: MIT
 goals:
 - Turn the owner's goals into shipped, verified work

@@ -8,6 +8,11 @@ All notable changes to Agents for All. Versions follow [Semantic Versioning](htt
 
 Claude Code and Codex only pick up an update when the version number changes, so every release bumps `VERSION`.
 
+## [1.2.2] - 2026-12-22
+
+### Added
+- Every Claude plugin now ships the Agents for All mascot as its directory listing icon (`.claude-plugin/icon.png`).
+
 ## [1.2.1] - 2026-12-22
 
 ### Changed
@@ -40,6 +45,7 @@ Claude Code and Codex only pick up an update when the version number changes, so
 - `/help-skills` on every platform that supports skills.
 - Documentation site with install guides, an interactive org chart and searchable agent and skill catalogs; responsive layout and dark mode.
 
+[1.2.2]: https://github.com/8ven0m8/agents-for-all/releases/tag/v1.2.2
 [1.2.1]: https://github.com/8ven0m8/agents-for-all/releases/tag/v1.2.1
 [1.2.0]: https://github.com/8ven0m8/agents-for-all/releases/tag/v1.2.0
 [1.1.0]: https://github.com/8ven0m8/agents-for-all/releases/tag/v1.1.0
