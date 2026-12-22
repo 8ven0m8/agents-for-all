@@ -22,7 +22,7 @@
     "@elizaos/plugin-bootstrap"
   ],
   "settings": {
-    "ANTHROPIC_LARGE_MODEL": "claude-opus-5-5",
+    "ANTHROPIC_LARGE_MODEL": "claude-opus-5-6",
     "ANTHROPIC_SMALL_MODEL": "claude-haiku-5-5"
   }
 }

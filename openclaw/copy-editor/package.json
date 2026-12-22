@@ -1,6 +1,6 @@
 {
   "name": "agents-for-all-copy-editor",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Line-level editor \u2014 grammar, punctuation, consistency, style guide enforcement, and proofreading. Sits after editor (structure) and before verifier (publication gate).",
   "license": "MIT",
   "type": "module",

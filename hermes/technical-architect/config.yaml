@@ -1,6 +1,6 @@
 # Minimal config. Add your own settings with: hermes -p <agent> config set KEY VALUE
 model:
-  default: claude-opus-5-5
+  default: claude-opus-5-6
   provider: anthropic
 quick_commands:
   help-skills:

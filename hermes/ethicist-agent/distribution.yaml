@@ -1,5 +1,5 @@
 name: ethicist-agent
-version: 1.2.0
+version: 1.2.1
 description: 'Council member who asks whether a proposal is right, not just whether
   it will work: who it affects, whether it is fair to them, and whether it is honest.'
 author: 8ven0m8

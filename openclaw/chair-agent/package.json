@@ -1,6 +1,6 @@
 {
   "name": "agents-for-all-chair-agent",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Runs the Democratic Council: frames the motion, moderates four debate rounds, tallies the vote and writes the verdict. Never argues a side.",
   "license": "MIT",
   "type": "module",

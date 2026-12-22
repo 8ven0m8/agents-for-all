@@ -242,7 +242,7 @@ def copy_skill(src, dst, portable):
 def agent_info(agent):
     home = PROFILES / agent
     cfg = load_yaml(home / "config.yaml")
-    model = str((cfg.get("model") or {}).get("default") or (cfg.get("model") or {}).get("model") or "claude-sonnet-5-5")
+    model = str((cfg.get("model") or {}).get("default") or (cfg.get("model") or {}).get("model") or "claude-sonnet-5-6")
     tier = "opus" if "opus" in model else "haiku" if "haiku" in model else "sonnet"
     prof = load_yaml(home / "profile.yaml")
     desc = COUNCIL_DESC.get(agent) or scrub(str(prof.get("description") or title_of(agent))).strip()
@@ -514,7 +514,7 @@ def build_paperclip(infos, infos_by):
                                         "or from a local clone. Full guide: https://agents.pranjalsapkota.com.np/#paperclip\n")
 
 
-ANTHROPIC_IDS = {"opus": "claude-opus-5-5", "sonnet": "claude-sonnet-5-5", "haiku": "claude-haiku-5-5"}
+ANTHROPIC_IDS = {"opus": "claude-opus-5-6", "sonnet": "claude-sonnet-5-6", "haiku": "claude-haiku-5-5"}
 
 
 def build_elizaos(infos):
