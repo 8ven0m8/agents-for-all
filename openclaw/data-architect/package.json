@@ -1,6 +1,6 @@
 {
   "name": "agents-for-all-data-architect",
-  "version": "1.2.4",
+  "version": "1.3.0",
   "description": "Data architect \u2014 data modeling, pipeline architecture, storage strategy, schema design, governance, and platform evaluation. Produces artifact-pyramid output with tradeoff analysis.",
   "license": "MIT",
   "type": "module",

@@ -1,6 +1,9 @@
 ---
 name: Kanban Strategist
 title: Kanban Strategist
+description: "Kanban flow strategist \u2014 diagnoses flow problems, designs board\
+  \ configurations, calibrates WIP limits, and sets up multi-portfolio operating models.\
+  \ Hermes-specific (uses Hermes kanban)."
 reportsTo: cpo
 skills:
 - artifact-pyramids

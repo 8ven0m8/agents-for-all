@@ -1,6 +1,9 @@
 ---
 name: Brand Designer
 title: Brand Designer
+description: "Brand identity specialist \u2014 creates comprehensive brand documentation\
+  \ covering strategy, visual identity (logo, color, typography, imagery), voice/tone,\
+  \ and usage guidelines."
 reportsTo: cpo
 skills:
 - artifact-pyramids

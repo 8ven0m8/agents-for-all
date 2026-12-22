@@ -77,17 +77,21 @@ paperclip/         company packages (claude_local and hermes_local)
 elizaos/           character files
 grok-bot/          setup messages + skills
 docs/              the documentation site
-tools/             upstream sync (tools/sync-upstream.py)
+tools/             upstream sync (sync-upstream.py) and the automatic check (check_repo.py)
 build.py           regenerates every platform folder from Hermes
 ```
 
 The platform folders and `docs/catalog.json` are generated. To change an agent, change it in Hermes and run `python3 build.py`.
 
+## Demos
+
+Real runs with full transcripts: [a council debate](docs/demos/council.md), [a goal taken from the CEO to reviewed work](docs/demos/company.md), and [our reviewer compared with plain Claude](docs/demos/review.md).
+
 ## Updates
 
 Releases are versioned; see [CHANGELOG.md](CHANGELOG.md). Claude Code and Codex update automatically when the version changes. On other platforms, pull and reinstall.
 
-The original agents keep improving upstream. `tools/sync-upstream.py` pulls those improvements with a three-way merge that keeps your own edits (dry run unless you pass `--apply`).
+The original agents keep improving upstream. `tools/sync-upstream.py` pulls those improvements with a three-way merge that keeps your own edits (dry run unless you pass `--apply`) and backs up every file it changes.
 
 ## Contributing
 

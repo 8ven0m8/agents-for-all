@@ -499,7 +499,7 @@ def build_paperclip(infos, infos_by):
                 if name not in seen:
                     copy_skill(src, root / "skills" / name, portable=(runtime == "claude"))
                     seen.add(name)
-            fm = {"name": title_of(a), "title": title_of(a), "reportsTo": REPORTS_TO[a], "skills": sorted(list(skills) + ["help-skills"])}
+            fm = {"name": title_of(a), "title": title_of(a), "description": info["desc"], "reportsTo": REPORTS_TO[a], "skills": sorted(list(skills) + ["help-skills"])}
             body = info["soul"] if runtime == "hermes" else portable_soul(info)
             (root / "agents" / a).mkdir(parents=True)
             (root / "agents" / a / "AGENTS.md").write_text("---\n" + yaml.safe_dump(fm, sort_keys=False) + "---\n\n" + body)

@@ -1,6 +1,6 @@
 {
   "name": "agents-for-all-implementation-planner",
-  "version": "1.2.4",
+  "version": "1.3.0",
   "description": "Implementation planner \u2014 maps work breakdown structures, identifies dependency chains, analyzes critical paths, sequences build phases, and produces milestone plans with risk buffers and rollback strategies.",
   "license": "MIT",
   "type": "module",

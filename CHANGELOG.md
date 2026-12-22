@@ -8,6 +8,20 @@ All notable changes to Agents for All. Versions follow [Semantic Versioning](htt
 
 Claude Code and Codex only pick up an update when the version number changes, so every release bumps `VERSION`.
 
+## [1.3.0] - 2026-12-22
+
+### Added
+- Demos on the docs site: a council debate, a goal taken from the CEO to reviewed work, and a review compared with plain Claude.
+- `tools/check_repo.py` and a GitHub Actions workflow that check every agent, skill, link, manifest and version on each push and pull request.
+- `tools/sync-upstream.py --resolved <agent>/<file>` to mark a conflict as merged by hand, and tests for the script.
+
+### Changed
+- 36 agents now put the answer in their reply. Before, many were told to reply with only a file path. They still write an artifact pyramid for work that needs files.
+
+### Fixed
+- `tools/sync-upstream.py` could damage files that aren't UTF-8, empty a file if a write failed, overwrite a conflict you had edited, bring back files you deleted, and never finish after a conflict. It now works on bytes, backs up every file it changes and tracks each conflict separately.
+- Paperclip agents have a description.
+
 ## [1.2.4] - 2026-12-22
 
 ### Removed
@@ -55,6 +69,7 @@ Claude Code and Codex only pick up an update when the version number changes, so
 - `/help-skills` on every platform that supports skills.
 - Documentation site with install guides, an interactive org chart and searchable agent and skill catalogs; responsive layout and dark mode.
 
+[1.3.0]: https://github.com/8ven0m8/agents-for-all/releases/tag/v1.3.0
 [1.2.4]: https://github.com/8ven0m8/agents-for-all/releases/tag/v1.2.4
 [1.2.3]: https://github.com/8ven0m8/agents-for-all/releases/tag/v1.2.3
 [1.2.2]: https://github.com/8ven0m8/agents-for-all/releases/tag/v1.2.2

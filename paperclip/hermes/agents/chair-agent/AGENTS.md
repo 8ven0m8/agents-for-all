@@ -1,6 +1,8 @@
 ---
 name: Council Chair
 title: Council Chair
+description: 'Runs the Democratic Council: frames the motion, moderates four debate
+  rounds, tallies the vote and writes the verdict. Never argues a side.'
 reportsTo: null
 skills:
 - democratic-council-chair
