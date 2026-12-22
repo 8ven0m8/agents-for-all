@@ -1,6 +1,6 @@
 {
   "name": "agents-for-all-backend-engineer",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "description": "Backend engineer \u2014 implements API endpoints (REST/gRPC/GraphQL), service logic, database access patterns, integration code, and service-level observability. Translates architecture designs into working server-side systems.",
   "license": "MIT",
   "type": "module",

@@ -1,6 +1,6 @@
 {
   "name": "agents-for-all-writer",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "description": "Drafts articles, blog posts, documentation, and long-form content. Owns structure, voice, and narrative flow.",
   "license": "MIT",
   "type": "module",

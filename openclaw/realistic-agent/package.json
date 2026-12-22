@@ -1,6 +1,6 @@
 {
   "name": "agents-for-all-realistic-agent",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "description": "Council member who judges proposals by what is most likely to happen, not the best or worst case, and by whether they can actually be carried out.",
   "license": "MIT",
   "type": "module",

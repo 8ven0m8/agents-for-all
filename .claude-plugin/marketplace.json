@@ -5,54 +5,54 @@
     "url": "https://github.com/8ven0m8/agents-for-all"
   },
   "description": "44 ready-made specialist agents (council, executives, engineering, planning, research and writing, design) with their skills.",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "plugins": [
     {
       "name": "council",
       "source": "./claude/plugins/council",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "description": "A five-member Democratic Council: a chair plus optimist, skeptic, realist and ethicist who debate and vote.",
       "category": "agents"
     },
     {
       "name": "executives",
       "source": "./claude/plugins/executives",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "description": "C-suite agents: CEO, CFO, CTO, COO, CMO, CPO, CHRO, CLO and a Chief of Staff.",
       "category": "agents"
     },
     {
       "name": "engineering",
       "source": "./claude/plugins/engineering",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "description": "Hands-on engineers: backend, frontend, platform, data, ML, SRE, security, QA, debugging, open source.",
       "category": "agents"
     },
     {
       "name": "planning",
       "source": "./claude/plugins/planning",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "description": "Architects, planners, product, orchestration, review and verification.",
       "category": "agents"
     },
     {
       "name": "research-writing",
       "source": "./claude/plugins/research-writing",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "description": "Research, data science, writing, editing, SEO and curation.",
       "category": "agents"
     },
     {
       "name": "design",
       "source": "./claude/plugins/design",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "description": "UX and brand design.",
       "category": "agents"
     },
     {
       "name": "help-skills",
       "source": "./claude/plugins/help-skills",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "description": "The /help-skills command: lists your skills as Important and Others.",
       "category": "productivity"
     }

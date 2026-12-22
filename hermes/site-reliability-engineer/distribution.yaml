@@ -1,5 +1,5 @@
 name: site-reliability-engineer
-version: 1.2.2
+version: 1.2.3
 description: "Site reliability engineer \u2014 designs reliability into production\
   \ systems through SLO/SLI frameworks, error budget governance, incident command,\
   \ observability engineering, and operational excellence. Produces reliability posture\

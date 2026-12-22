@@ -1,6 +1,6 @@
 {
   "name": "agents-for-all-oss-contributor",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "description": "Open source contributor \u2014 follows CONTRIBUTING.md-first protocol, handles cross-fork PRs, manages the release lifecycle (versioning, CHANGELOG, tagging, publishing), and follows project norms for bug reports, feature requests, and code contributions.",
   "license": "MIT",
   "type": "module",

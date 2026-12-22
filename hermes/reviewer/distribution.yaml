@@ -1,5 +1,5 @@
 name: reviewer
-version: 1.2.2
+version: 1.2.3
 description: "Code and architecture reviewer \u2014 reviews PRs, runs quality gates,\
   \ audits for regressions, and verifies against standards."
 author: 8ven0m8

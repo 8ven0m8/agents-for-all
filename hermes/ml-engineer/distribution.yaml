@@ -1,5 +1,5 @@
 name: ml-engineer
-version: 1.2.2
+version: 1.2.3
 description: "ML engineer \u2014 model training, fine-tuning (LoRA/QLoRA), evaluation,\
   \ quantization, and inference serving methodology. Bridges model research and production\
   \ deployment through reproducible pipelines and rigorous evaluation."
