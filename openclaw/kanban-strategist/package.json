@@ -1,6 +1,6 @@
 {
   "name": "agents-for-all-kanban-strategist",
-  "version": "1.2.3",
+  "version": "1.2.4",
   "description": "Kanban flow strategist \u2014 diagnoses flow problems, designs board configurations, calibrates WIP limits, and sets up multi-portfolio operating models. Hermes-specific (uses Hermes kanban).",
   "license": "MIT",
   "type": "module",

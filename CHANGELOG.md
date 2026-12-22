@@ -8,6 +8,11 @@ All notable changes to Agents for All. Versions follow [Semantic Versioning](htt
 
 Claude Code and Codex only pick up an update when the version number changes, so every release bumps `VERSION`.
 
+## [1.2.4] - 2026-12-22
+
+### Removed
+- `claude/directory/design`, the edition made for Anthropic's plugin directory. The plugins are available from this repository's own marketplace; `design@agents-for-all` is unchanged.
+
 ## [1.2.3] - 2026-12-22
 
 ### Added
@@ -50,6 +55,7 @@ Claude Code and Codex only pick up an update when the version number changes, so
 - `/help-skills` on every platform that supports skills.
 - Documentation site with install guides, an interactive org chart and searchable agent and skill catalogs; responsive layout and dark mode.
 
+[1.2.4]: https://github.com/8ven0m8/agents-for-all/releases/tag/v1.2.4
 [1.2.3]: https://github.com/8ven0m8/agents-for-all/releases/tag/v1.2.3
 [1.2.2]: https://github.com/8ven0m8/agents-for-all/releases/tag/v1.2.2
 [1.2.1]: https://github.com/8ven0m8/agents-for-all/releases/tag/v1.2.1

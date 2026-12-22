@@ -702,12 +702,6 @@ def main():
     by = {i["name"]: i for i in infos}
     build_hermes(infos)
     build_claude(by)
-    sys.path.insert(0, str(REPO / "tools"))
-    import directory_edition
-    problems = directory_edition.build(REPO)
-    if problems:
-        print("DIRECTORY EDITION FAILED:\n  " + "\n  ".join(problems))
-        sys.exit(3)
     build_codex(infos)
     build_openclaw(infos)
     build_paperclip(infos, by)

@@ -1,6 +1,6 @@
 {
   "name": "agents-for-all-ethicist-agent",
-  "version": "1.2.3",
+  "version": "1.2.4",
   "description": "Council member who asks whether a proposal is right, not just whether it will work: who it affects, whether it is fair to them, and whether it is honest.",
   "license": "MIT",
   "type": "module",

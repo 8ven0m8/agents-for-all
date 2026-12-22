@@ -1,6 +1,6 @@
 {
   "name": "agents-for-all-debugger",
-  "version": "1.2.3",
+  "version": "1.2.4",
   "description": "Systematic debugger \u2014 finds root causes before fixing. Expert in error investigation, reproduction, and test-driven debugging.",
   "license": "MIT",
   "type": "module",

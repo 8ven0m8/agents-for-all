@@ -1,6 +1,6 @@
 {
   "name": "agents-for-all-qa-engineer",
-  "version": "1.2.3",
+  "version": "1.2.4",
   "description": "QA engineer \u2014 test strategy, test automation, regression testing, and quality gates. Designs testing approaches that make confident shipping routine.",
   "license": "MIT",
   "type": "module",
